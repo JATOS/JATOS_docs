@@ -11,6 +11,9 @@ Please [cite us](http://journals.plos.org/plosone/article?id=10.1371/journal.pon
 **Please complete our short [survey](https://forms.gle/Jtjw4LxpyWVFEtG17) on how (much) you use JATOS (ca. 3 min). It’s very important for us!**
 
 ### 2026
+
+Borges, P.B., Mueller, J.L. (2026) Inner speech propensity modulates electrophysiological markers of visual word and object recognition. *Sci Rep*. [DOI](https://doi.org/10.1038/s41598-026-81776-4)
+
 Reichardt, R., Polner, B., Simor, P. (2026) The graded novelty encoding task: Limitations and potential. *Brain and Cognition*. [DOI](https://doi.org/10.1016/j.bandc.2023.106029)
 
 Gruner, M., Schumacher, T., Grauerholz, A., Hannig, J. E., Schönicke, C., & Calero Valdez, A. (2026). AI-Assisted Visual Search: Effects of Cueing Method and Display Type on Detection, Compliance, and Skill Retention. *International Journal of Human–Computer Interaction*. [DOI](https://doi.org/10.1080/10447318.2026.2759214)
