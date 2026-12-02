@@ -10,6 +10,9 @@ Please [cite us](http://journals.plos.org/plosone/article?id=10.1371/journal.pon
 
 **Please complete our short [survey](https://forms.gle/Jtjw4LxpyWVFEtG17) on how (much) you use JATOS (ca. 3 min). It’s very important for us!**
 
+### 2027 
+Şahin, G. (2027) The association between egalitarian gender perception and stereotype-consistent false memories: an individual differences approach. *Cogn Process*. [DOI](https://doi.org/10.1007/s10339-026-01411-y)
+
 ### 2026
 
 Borges, P.B., Mueller, J.L. (2026) Inner speech propensity modulates electrophysiological markers of visual word and object recognition. *Sci Rep*. [DOI](https://doi.org/10.1038/s41598-026-81776-4)
