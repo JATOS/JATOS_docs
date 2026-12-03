@@ -14,6 +14,7 @@ Please [cite us](http://journals.plos.org/plosone/article?id=10.1371/journal.pon
 Şahin, G. (2027) The association between egalitarian gender perception and stereotype-consistent false memories: an individual differences approach. *Cogn Process*. [DOI](https://doi.org/10.1007/s10339-026-01411-y)
 
 ### 2026
+Stark, K., Abdel Rahman, R. (2026) Lying and truth-telling in social interaction: Basic mechanisms. *Cognition*. [DOI](https://doi.org/10.1016/j.cognition.2026.106690)
 
 Borges, P.B., Mueller, J.L. (2026) Inner speech propensity modulates electrophysiological markers of visual word and object recognition. *Sci Rep*. [DOI](https://doi.org/10.1038/s41598-026-81776-4)
 
