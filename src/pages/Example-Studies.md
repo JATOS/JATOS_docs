@@ -1,6 +1,6 @@
 ---
 title: Example Studies 
-keywords: example studies, jspsych, lab.js, labjs, osweb, opensesame, javascript, bootstrap, jquery, pure, css, highchart, survey, metacognition, prolific
+keywords: example studies, examples
 slug: /Example-Studies.html
 hide_table_of_contents: true
 ---
@@ -33,6 +33,7 @@ If you wrote an example study that you'd like to share, please feel free to [con
 | [Random Dot Kinematogram](https://github.com/JATOS/JATOS_examples/raw/main/examples/rdk.zip) | A random dot kinematogram (RDK) for online visual psychophysics and the use in web browsers. By _Sivananda Rajananda, Hakwan Lau, Brian Odegaard_ ([preprint](https://www.biorxiv.org/content/early/2017/09/21/192377)). | [jsPsych](https://www.jspsych.org/) | - | <div style={{'width':'100%'}}>![](/img/example-studies/Screenshot_rdk.png)</div> |
 | [Demographic and Survey Questions](https://github.com/JATOS/JATOS_examples/raw/main/examples/survey.js_ui_example.jzip) | [SurveyJS](http://surveyjs.org) is an easy to use library with a great online interface to create surveys and questionaires.| [SurveyJS](https://surveyjs.io/) | -| <div style={{'width':'100%'}}>![](/img/example-studies/survey-js-screenshot.png)</div> |
 | [Instructions with Google Slides](https://github.com/JATOS/JATOS_examples/raw/main/examples/intro_with_google_slides.jzip) | Use Google Slides to make an quick, easy and versatile instruction page. Might not be the prettiest, but it does the job.| [Google Slides](https://www.google.com/slides/about/) | - | <div style={{'width':'100%'}}>![](/img/example-studies/Screenshot_intro_slides.png)</div> |
+| [VR Target Touch (Ouvrai)](https://github.com/JATOS/JATOS_examples/raw/main/examples/ouvrai_vr_demo.jzip) | Ouvrai Example: touch three targets with a VR controller, or try the mouse preview on desktop. Adapted from Ouvrai’s reaching template. VR requires HTTPS and a WebXR-capable headset browser. | [Ouvrai](https://github.com/EvanCesanek/Ouvrai), [Three.js](https://threejs.org/), WebXR | - | - |
 | [p5.js 2D Graphics Showcase](https://github.com/JATOS/JATOS_examples/raw/main/examples/p5.js_examples.jzip) | [p5.js](https://p5js.org/) is a graphics library to easily create 2D and 3D graphics without deeper knowledge of how those graphics are rendered. Additionally one can add user interaction, video, sound, or capture from the webcam or the mic. Have a look at their [example section](https://p5js.org/examples/). | [p5.js](https://p5js.org/) | - | <div style={{'width':'100%'}}>![](/img/example-studies/p5-js-screenshot5.gif)</div> |
 | [Video](https://github.com/JATOS/JATOS_examples/raw/main/examples/video_example_study.jzip) | Shows how to embed a video with HTML 5 by using the browsers video player, YouTube, or the [video.js](http://www.videojs.com/) JavaScript library. | - | - |  <div style={{'width':'100%'}}>![](/img/example-studies/Screenshot_videoExample2.png)</div> |
 | [Results in CSV](https://github.com/JATOS/JATOS_examples/raw/main/examples/results_as_csv_example.jzip) | Simple example of how to store results in CSV format. | - | - |  <div style={{'width':'100%'}}>![](/img/example-studies/Screenshot_csv_example.png)</div> |
