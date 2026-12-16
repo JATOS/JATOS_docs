@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkjatos_docs)?globalThis.webpackChunkjatos_docs:globalThis.webpackChunkjatos_docs=[]).push([[7643],{18506(s,a,o){o(96540);var c=o(78466),h=o(46784),b=o(37107),d=o(37875),k=o(66188),l=o(7897);b.Yv.add(d.Cvc,k.X7I,l.C91);const r={...c.A,FAIcon:h.g};o.d(a,["A",0,r])}}]);
