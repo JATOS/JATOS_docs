@@ -208,7 +208,7 @@ export default function StudyCatalog() {
                   </ul>
                 )}
               </div>
-              {(study.authors?.length > 0 || study.license || study.studyVersion || study.testedWithJatos?.length > 0 ||
+              {(study.authors?.length > 0 || study.license || study.studyVersion || study.minJatosVersion ||
                 study.sourceUrl || study.publicationUrl || study.archiveUrl || study.recordUrl) && (
                 <dl className={`card__body ${styles.metadata}`}>
                   {study.authors?.length > 0 && <div>
@@ -223,8 +223,8 @@ export default function StudyCatalog() {
                   {study.studyVersion && <div>
                     <dt>Study version</dt><dd>{study.studyVersion}</dd>
                   </div>}
-                  {study.testedWithJatos?.length > 0 && <div>
-                    <dt>Tested with JATOS</dt><dd>{study.testedWithJatos.join(', ')}</dd>
+                  {study.minJatosVersion && <div>
+                    <dt>Minimum JATOS version</dt><dd>{study.minJatosVersion}</dd>
                   </div>}
                   {study.sourceUrl && <div>
                     <dt>Source</dt><dd><CatalogLink url={study.sourceUrl} /></dd>
