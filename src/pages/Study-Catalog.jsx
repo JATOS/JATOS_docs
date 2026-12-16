@@ -149,7 +149,7 @@ export default function StudyCatalog() {
         <p>
           <a className="button button--primary margin-right--md margin-bottom--sm"
             href="https://github.com/JATOS/study-catalog/issues/new?template=submit-study.yml">
-            Submit a study
+            Publish a study
           </a>
           <a className="button button--secondary margin-bottom--sm"
             href="https://github.com/JATOS/study-catalog/issues/new?template=change-study.yml">
