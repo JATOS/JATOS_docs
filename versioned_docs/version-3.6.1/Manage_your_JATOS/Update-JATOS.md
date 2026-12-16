@@ -4,7 +4,7 @@ slug: /Update-JATOS
 sidebar_position: 3
 ---
 
-**If you want to update a JATOS server please read [this page](/Updating-a-JATOS-server-installation.html) first.**
+**If you want to update a JATOS server please read [this page](../Serving_the_Internet/Updating-a-JATOS-server-installation.md) first.**
 
 We'll periodically update JATOS with new features and bug fixes. We recommend you stay up to date with the [latest release](https://github.com/JATOS/JATOS/releases). However if you are currently running a study it's always safest to keep the same JATOS version throughout the whole experiment.
 
@@ -22,7 +22,7 @@ The process is pretty self-explanatory, but anyway, we'll explain it here in det
    ![Update notification Schreenshot](/img/autoupdate-notification.png)
 
 1. We expect no problems, but sh&t happens. We recommend that you **back up your result data, result files, study assets folder and study logs** before continuing.
-1. Click on _Update_, confirm that you want to continue and the latest JATOS version will be downloaded from GitHub and saved in your system's temporary folder. Usually the variant downloaded will be the one without bundled Java. Only in cases where JATOS switches to a newer version of Java a bundled version is required [(see below)](#Versions-with-newer-Java-required). The download might take a while depending on your internet connection.
+1. Click on _Update_, confirm that you want to continue and the latest JATOS version will be downloaded from GitHub and saved in your system's temporary folder. Usually the variant downloaded will be the one without bundled Java. Only in cases where JATOS switches to a newer version of Java a bundled version is required [(see below)](#versions-with-newer-java-required). The download might take a while depending on your internet connection.
 1. After download is complete, you will be asked again for confirmation. By default, JATOS will **back up**: it will copy the content of its own installation folder into a folder with the name _backup_x.x.x_ (x.x.x is the version before the update). This will usually include your embedded H2 database, your study assets and logs - **but not your MySQL database** (should you have one). If anything goes wrong in the auto-update, you have everything in this backup folder to start the old JATOS again. This backup will use up disk space (therefore you can opt out).
 
    ![Update notification Schreenshot](/img/autoupdate-update-and-restart.png)
@@ -41,7 +41,7 @@ Pre-releases will not be available as auto-updates by default. If you want to fo
 The parameter _version_ can be added to your JATOS home page URL (e.g. _localhost/jatos?version=v3.6.1_) and takes the version tag as specified in GitHub and enforces an update to this version. This should never be used on a JATOS server that stores any valuable data.
 
 #### Major updates
-Auto-updating might not always be possible. JATOS versions will be flagged so that they are not available for auto-update. You'll have to do a [manual update](#Manual-Updates).
+Auto-updating might not always be possible. JATOS versions will be flagged so that they are not available for auto-update. You'll have to do a [manual update](#manual-update).
 
 #### Versions with newer Java required
 Since version 3.4.1 JATOS uses Java 11 - older versions use Java 8. Future versions will likely require newer Java versions. If you're updating from a JATOS version using Java 8 to (say) another version using Java 11, the auto-update process will automatically download JATOS bundled with the new Java, regardless of wich variant you are currently using. If you do not like the bundled Java and use your own version you can always remove the folder _jre_ later on after the update.
@@ -50,7 +50,7 @@ Since version 3.4.1 JATOS uses Java 11 - older versions use Java 8. Future versi
 ## Manual Update
 
 ### Updating a local installation of JATOS 
-(The procedure is different if you want to [update JATOS on a server installation](Updating-a-JATOS-server-installation.html))
+(The procedure is different if you want to [update JATOS on a server installation](../Serving_the_Internet/Updating-a-JATOS-server-installation.md))
 
 To be absolutely safe you can install the new JATOS version and keep the old one untouched. This way you can switch back if something fails. Just remember that only one JATOS can run at the same time. Always stop your old JATOS instance before starting another one.
 

@@ -73,7 +73,7 @@ Each cookie contains the following parameters:
   * `creationTime`: Timestamp (epoch time) of the cookie's creation.
   * `studyAssets`: Name of the directory where the study's assets are stored on the JATOS server.
   * `jatosRun`: State of a study run with a JatosWorker. This field is null if the run doesn't belong to a JatosWorker. It primarily distinguishes between a full study run and a component-only run.
-  * `urlBasePath`: [Base path under which JATOS resides](JATOS_Configuration#url-base-path-jatos).
+  * `urlBasePath`: [Base path under which JATOS resides](JATOS_Configuration#url-base-path).
 
 **Example:** `batchId=1&componentId=1&componentPos=1&componentResultId=35&creationTime=1639502424728&studyAssets=jatosjs_test_study&urlBasePath=/&jatosRun=RUN_STUDY&groupResultId=null&studyId=1&studyResultId=33&studyResultUuid=7d5b3da2-b0bf-4e22-98bc-f0e5d7752c00&workerId=1&workerType=Jatos`
 

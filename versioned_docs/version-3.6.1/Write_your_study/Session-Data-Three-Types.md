@@ -35,7 +35,7 @@ The data stored in the sessions are not exported or imported together with a stu
 
 ## Example Study
 
-We have an [example study](Example-Studies.html#study-group-and-batch-session-example-study), where we show the three different session types in action. Try it yourself:
+We have an [example study](/Example-Studies.html#study-group-and-batch-session-example-study), where we show the three different session types in action. Try it yourself:
 
 1. Download and import the study. You'll find that the study contains two components: "First" and "Second". 
 
@@ -45,7 +45,7 @@ We have an [example study](Example-Studies.html#study-group-and-batch-session-ex
 
    ![First component screenshot](/img/ChatExample_1.png)
 
-1. When you click on 'Next', the second component will load. Here you will see two chat windows: The left one is called the group chat because it uses the Group Session; the right one is called batch chat because it uses the Batch Session. For now you're alone in these chat rooms. So, without closing this run and from new browser tabs, **run the study 2 more times (at least)**. You can choose any worker type you want. Additional runs with the JATOS worker will work but you can also [use other worker types](Run-your-Study-with-Batch-Manager-and-Worker-Setup.html#worker-setup).
+1. When you click on 'Next', the second component will load. Here you will see two chat windows: The left one is called the group chat because it uses the Group Session; the right one is called batch chat because it uses the Batch Session. For now you're alone in these chat rooms. So, without closing this run and from new browser tabs, **run the study 2 more times (at least)**. You can choose any worker type you want. Additional runs with the JATOS worker will work but you can also [use other worker types](../Run_your_study/Run-your-Study-with-Worker-and-Batch-Manager.md#worker-setup).
 
    ![Second component screenshot](/img/ChatExample_2.png)
 

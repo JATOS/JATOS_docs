@@ -27,7 +27,7 @@ sidebar_position: 5
    * To see whole-study results, click on the **Results** button on the top of the page.
    * To see results from individual components, click on the **Results** buttons on each component's row.
 
-   For example, you can see each result's details by clicking on the little arrow to the left of its row ([more information on how to mangage results](Manage-results.html)).
+   For example, you can see each result's details by clicking on the little arrow to the left of its row ([more information on how to mangage results](Manage-Results.html)).
 
    _Here's a screenshot of a study's results view:_
    ![Results View screenshot](/img/ResultsView-Screenshot3.png)

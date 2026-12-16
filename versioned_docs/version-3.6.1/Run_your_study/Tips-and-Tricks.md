@@ -56,7 +56,7 @@ But there is a way (you'll need to send the worker a new link).
 
 You'll need three IDs: 1) _study ID_, 2) _component ID_ of the component from where to restart, and 3) the _study result ID_. All three IDs are quite easy to get from JATOS' GUI. The component ID can be found in the component table of the study. The study result ID is shown in the study result table. The study ID is part of the URL of every study view, e.g. if the URL of the study view is https://cortex.jatos.org/jatos/19 then the study ID is 19.
 
-Then the worker who abandoned the study can continue it with the link: ht<span>tps://</span>my-domain-name/publix/<_study ID_\>/\<_component ID_\>/start?srid=\<_study result ID_\>.
+Then the worker who abandoned the study can continue it with the link: `https://my-domain-name/publix/<study ID>/<component ID>/start?srid=<study result ID>`.
 
 E.g. 
 * study ID: `31`

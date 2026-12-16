@@ -154,7 +154,7 @@ You can disable the service with `systemctl disable jatos.service`. If you chang
 
 ### 10. [Optional] Backup
 
-The easiest way to backup is to let JATOS users care themselves for their own data. JATOS has an easy to use [export function for result data](Manage-results.html). So you could just tell everyone to export their data regularily.
+The easiest way to backup is to let JATOS users care themselves for their own data. JATOS has an easy to use [export function for result data](Manage-Results.html). So you could just tell everyone to export their data regularily.
 
 But if you want to set up a regular backup of the data stored in JATOS here are the necessary steps. Those data consists of several parts and all have to be backed up to be able to fully restore JATOS later.
 

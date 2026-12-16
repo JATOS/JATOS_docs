@@ -28,6 +28,6 @@ Press the **New Study** button in the header of your local JATOS. Then edit the 
 
 ## Modify an existing study
 
-Take an existing study (e.g. from [Example Studies](Example-Studies.html)) as a prototype and modify it bit by bit. Press on the **Import** button in the header and select the file of the study. Then see the source code in your study assets folder, which is usually in your JATOS installation folder.
+Take an existing study (e.g. from [Example Studies](/Example-Studies)) as a prototype and modify it bit by bit. Press on the **Import** button in the header and select the file of the study. Then see the source code in your study assets folder, which is usually in your JATOS installation folder.
 
 

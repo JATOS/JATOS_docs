@@ -48,4 +48,4 @@ Please note that sometimes jsPsych versions have slight differences. These steps
     });
     ```
 
-That's all there is to it! For a complete example using jsPsych, check out the '_Simple Reaction Time Task_' in our [example studies](Example-Studies). Additionally, the '_jsPsych 8 Examples_' study offers 79 different jsPsych demos and examples.
+That's all there is to it! For a complete example using jsPsych, check out the '_Simple Reaction Time Task_' in our [example studies](/Example-Studies). Additionally, the '_jsPsych 8 Examples_' study offers 79 different jsPsych demos and examples.

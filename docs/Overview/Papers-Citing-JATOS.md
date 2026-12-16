@@ -118,7 +118,7 @@ Dutli, J., Oberauer, K., & Bartsch, L. M. (2025). Is repetition learning preserv
 
 Schreiner, M. R., & Kunde, W. (2025). Integrating action-effect episodes into long-term memory as a function of control. *Journal of Experimental Psychology: Learning, Memory, and Cognition*. [DOI](https://doi.org/10.1037/xlm0001544)
 
-van Moorselaar, D., Theeuwes, J., Van der Stigchel, S. Alpha-Band Activity Tracks Reflexive Changes in the Breadth of the Zoom Lens of Attention. *Journal of Neuroscience*.[DOI](www.doi.org/10.1523/JNEUROSCI.0706-25.2025)
+van Moorselaar, D., Theeuwes, J., Van der Stigchel, S. Alpha-Band Activity Tracks Reflexive Changes in the Breadth of the Zoom Lens of Attention. *Journal of Neuroscience*.[DOI](https://doi.org/10.1523/JNEUROSCI.0706-25.2025)
 
 Saccani, M.S., Contemori, G.,Bonato, M. (2025) Unveiling contralesional omissions six years after stroke. Effects of top-down and bottom-up manipulations. *Cortex*. [DOI](https://doi.org/10.1016/j.cortex.2025.09.002)
 
@@ -417,7 +417,7 @@ Wang, X., Li, X., Yin, Z., Wu, Y., & Liu, J. (2023). Emotional intelligence of L
 
 Marks, R.A., Eggleston, R., Kovelman, I. (2023) Brain bases of morphological awareness and longitudinal word reading outcomes. *Journal of Experimental Child Psychology*. [DOI](https://doi.org/10.1016/j.jecp.2023.105802)
 
-Magnabosco, F., Hauk, O. (2023) An eye on semantics: a study on the influence of concreteness and predictability on early fixation durations. *Language, Cognition and Neuroscience*. [DOI](www.doi.org/10.1080/23273798.2023.2274558)
+Magnabosco, F., Hauk, O. (2023) An eye on semantics: a study on the influence of concreteness and predictability on early fixation durations. *Language, Cognition and Neuroscience*. [DOI](https://doi.org/10.1080/23273798.2023.2274558)
 
 Oberholzer, Y., Olschewski, S., Scheibehenne, B. Complexity Aversion in Risky Choices and Valuations: Moderators and Possible Causes. *Journal of Economic Psychology*. [DOI](https://doi.org/10.1016/j.joep.2023.102681).
 
@@ -686,13 +686,13 @@ Bogaerts, L., van Moorselaar, D., & Theeuwes, J. (2022). Does it help to expect 
 
 Lacassagne, D., Béna, J., Corneille, O. (2022). Is Earth a perfect square? Repetition increases the perceived truth of highly implausible statements. *Cognition* [DOI](https://doi.org/10.1016/j.cognition.2022.105052)
 
-Béna, J. & Corneille, O. (2022). Revisiting Dissociation Hypotheses with a Structural fit Approach: The Case of the Prepared Reflex Framework. *Journal of Experimental Social Psychology*. [DOI](10.1016/j.jesp.2022.104297)
+Béna, J. & Corneille, O. (2022). Revisiting Dissociation Hypotheses with a Structural fit Approach: The Case of the Prepared Reflex Framework. *Journal of Experimental Social Psychology*. [DOI](https://doi.org/10.1016/j.jesp.2022.104297)
 
 Scaltritti, M., Job, R. & Sulpizio, S. (2022) Different types of semantic interference, same lapses of attention: Evidence from Stroop tasks. *Mem Cogn*. [DOI](https://doi.org/10.3758/s13421-021-01256-0)
 
 Zhang J, Wu Y. (2022) Epistemic reasoning in pragmatic inferencing by non-native speakers: The case of scalar implicatures. *Second Language Research*. [DOI](doi:10.1177/02676583211069735)
 
-Vandendaele, A., Grainger, J. (2022). Now you see it, now you don't: Flanker presence induces the word concreteness effect. *Cognition* [DOI](10.1016/j.cognition.2021.104945).
+Vandendaele, A., Grainger, J. (2022). Now you see it, now you don't: Flanker presence induces the word concreteness effect. *Cognition* [DOI](https://doi.org/10.1016/j.cognition.2021.104945).
 
 
 
@@ -709,7 +709,7 @@ Gorin, S. (2021). EXPRESS: Temporal grouping effects in verbal and musical short
 
 van Moorselaar, D., Theeuwes, J. (2021) Spatial suppression due to statistical regularities in a visual detection task. *Atten Percept Psychophys.* [DOI](https://doi.org/10.3758/s13414-021-02330-0)
 
-Lallement, C. & Lemaire, P. (2021) Age-related differences in how negative emotions influence arithmetic performance, *Cognition and Emotion* [DOI](10.1080/02699931.2021.1967884)
+Lallement, C. & Lemaire, P. (2021) Age-related differences in how negative emotions influence arithmetic performance, *Cognition and Emotion* [DOI](https://doi.org/10.1080/02699931.2021.1967884)
 
 Mazor, M., Moran, R., Fleming, SM. (2021) Metacognitive asymmetries in visual perception, *Neuroscience of Consciousness*, Volume 2021, Issue 1, 2021, niab005, [DOI](https://doi.org/10.1093/nc/niab005)
 
@@ -749,7 +749,7 @@ Vogt, A., Hauber, R., Kuhlen, A.K. et al. (2021) Internet-based language product
 
 Neto, P. A. S. O., Cui, A.-X., Rojas, P., Vanzella, P., & Cuddy, L. L. (2021). Not just cents: Physical and psychological influences on interval perception. *Psychomusicology: Music, Mind, and Brain.* Advance online publication. [DOI](https://doi.org/10.1037/pmu0000272)
 
-Los, S.A., Nieuwenstein, J., Bouharab, A., Stephens, D.J., Meeter, M., Kruijne, W. (2021) The warning stimulus as retrieval cue: The role of associative memory in temporal preparation. *Cognitive Psychology*, 125, 101378. [DOI](10.1016/j.cogpsych.2021.101378) 
+Los, S.A., Nieuwenstein, J., Bouharab, A., Stephens, D.J., Meeter, M., Kruijne, W. (2021) The warning stimulus as retrieval cue: The role of associative memory in temporal preparation. *Cognitive Psychology*, 125, 101378. [DOI](https://doi.org/10.1016/j.cogpsych.2021.101378)
 
 Ren, K., & Gunderson, E. A. (2021). The dynamic nature of children’s strategy use after receiving accuracy feedback in decimal comparisons. *Journal of Experimental Child Psychology*, 202, 105015. [DOI](https://doi.org/10.1016/j.jecp.2020.105015) 
 
@@ -778,7 +778,7 @@ Cooper, E., Greve, A., & Henson, R. N. (2019). Investigating Fast Mapping Task C
 
 MacGregor, L. J., Rodd, J. M., Gilbert, R. A., Hauk, O., Sohoglu, E., & Davis, M. H. (2019). The Neural Time Course of Semantic Ambiguity Resolution in Speech Comprehension. *Journal of Cognitive Neuroscience*, 1–23. [DOI](https://doi.org/10.1162/jocn_a_01493)
 
-Ren, K., & Gunderson, E. A. (2019). Malleability of whole-number and fraction biases in decimal comparison. *Developmental Psychology*, 55(11), 2263–2274. [DOI](10.1037/dev0000797)
+Ren, K., & Gunderson, E. A. (2019). Malleability of whole-number and fraction biases in decimal comparison. *Developmental Psychology*, 55(11), 2263–2274. [DOI](https://doi.org/10.1037/dev0000797)
 
 ### 2018
 

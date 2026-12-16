@@ -1,7 +1,7 @@
 ---
 title: Example Studies 
-keywords: example studies, examples
-slug: /Example-Studies.html
+keywords: [example studies, examples]
+slug: /Example-Studies
 hide_table_of_contents: true
 ---
 
@@ -45,7 +45,7 @@ If you wrote an example study that you'd like to share, please feel free to [con
 | [Plot Data](https://github.com/JATOS/JATOS_examples/raw/main/examples/data_visualization_-_example.jzip) | A slightly different use for JATOS: as a regular server to display an HTML page that displays study results. | [Highcharts](http://www.highcharts.com/) | - |  <div style={{'width':'100%'}}>![](/img/example-studies/Screenshot_dataDisplay_scatter.png)</div> |
 | [Attentional Capture](https://github.com/JATOS/JATOS_examples/raw/main/examples/reward_capture.osexp.zip) | Standard task to show how to use OSWeb with JATOS. | [OpenSesame](https://osdoc.cogsci.nl/), [OSWeb](https://osdoc.cogsci.nl/manual/osweb/#the-osweb-extension) | - |  <div style={{'width':'100%'}}>![](/img/example-studies/Screenshot_osweb_reward_capture.png)</div> |
 | [Survey (Self Regulation)](https://github.com/JATOS/JATOS_examples/raw/main/examples/self_regulation_survey.jzip) | A standard questionnaire. Taken from [expfactory](http://expfactory.github.io/). | [JQuery Form](https://jqueryform.com/) | - |  <div style={{'width':'100%'}}>![](/img/example-studies/Screenshot_selfRegulationSurvey.png)</div> |
-| [Invaders Game](https://github.com/JATOS/JATOS_examples/raw/main/examples/invaders_with_phaser.jzip) | Classical arcade game. From Phaser's [examples page](github.com/photonstorm/phaser-examples). | [phaser.io](http://phaser.io/) | - |  <div style={{'width':'100%'}}>![](/img/example-studies/Screenshot_spaceInvaders.png)</div> |
+| [Invaders Game](https://github.com/JATOS/JATOS_examples/raw/main/examples/invaders_with_phaser.jzip) | Classical arcade game. From Phaser's [examples page](https://github.com/photonstorm/phaser-examples). | [phaser.io](http://phaser.io/) | - |  <div style={{'width':'100%'}}>![](/img/example-studies/Screenshot_spaceInvaders.png)</div> |
 | [HexGL Game](https://github.com/JATOS/JATOS_examples/raw/main/examples/hexgl.zip) | Futuristic racing [game](https://github.com/BKcore/HexGL) by [Thibaut Despoulain](http://bkcore.com/). | HTML5, WebGL  | - |  <div style={{'width':'100%'}}>![](/img/example-studies/Screenshot_hexgl.png)</div> |
 | [Mouse Tracking with Arithmetics](https://github.com/JATOS/JATOS_examples/raw/main/examples/arithmetics_with_touch_or_mouse_tracking.jzip) | Following Pinheiro-Chagas, P., Dotan, D., Piazza, M., & Dehaene, S. (2017). Finger tracking reveals the covert stages of mental arithmetic. Open Mind: Discoveries in Cognitive Science, 1(1), 30–41. doi:10.1162/opmia00003 | - | - | <div style={{'width':'100%'}}>![](/img/example-studies/Screenshot_arithmetics.png)</div> |
 | [Binocular Rivalry](https://github.com/JATOS/JATOS_examples/raw/main/examples/binocular_rivalry.jzip) | Using Gabor patches to demonstrate binocular rivalry with a Google Cardboard | - | - | <div style={{'width':'100%'}}>![](/img/example-studies/Screenshot_binocular_rivalry.png)</div> |

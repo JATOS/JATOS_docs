@@ -30,7 +30,7 @@ Now that you have a study imported, it's time to explore:
   * After running the study, you can review the results:
       * For **whole-study results**, click the **Results** button at the top of the page.
       * For **results from individual components**, click the **Results** buttons located in each component's row.
-      * You can view detailed information for each result by clicking the **▼** to the left of its row ([find more information on managing results here](Manage-results)).
+      * You can view detailed information for each result by clicking the **▼** to the left of its row ([find more information on managing results here](Manage-Results)).
 
 Here's a screenshot of a study's results view:
 ![Results View screenshot](/img/v39x/results_view_12.png)

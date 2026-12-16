@@ -4,7 +4,7 @@ slug: /Update-JATOS
 sidebar_position: 3
 ---
 
-**If you want to update a JATOS server please read [this page](/Updating-a-JATOS-server-installation.html) first.**
+**If you want to update a JATOS server please read [this page](../Serving_the_Internet/Updating-a-JATOS-server-installation.md) first.**
 
 We'll periodically update JATOS with new features and bug fixes. We recommend you stay up to date with the [latest release](https://github.com/JATOS/JATOS/releases). However if you are currently running a study it's always safest to keep the same JATOS version throughout the whole experiment.
 
@@ -51,7 +51,7 @@ The parameter `version` can be added to the JATOS administration page's URL. It 
 
 To be absolutely safe you can install the new JATOS version and keep the old one untouched. This way you can switch back if something fails. Just remember that only one JATOS can run at the same time. Always stop your old JATOS instance before starting another one.
 
-You can update your local JATOS instance in two main ways (The procedure is a little different if you want to [update JATOS on a server installation](Updating-a-JATOS-server-installation.html)):
+You can update your local JATOS instance in two main ways (The procedure is a little different if you want to [update JATOS on a server installation](../Serving_the_Internet/Updating-a-JATOS-server-installation.md)):
  
 
 ### First, easy way: discarding your result data
