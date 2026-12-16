@@ -1,7 +1,7 @@
 ---
 title: Example Studies 
 keywords: [example studies, examples]
-slug: /Example-Studies
+slug: /Example-Studies.html
 hide_table_of_contents: true
 ---
 
