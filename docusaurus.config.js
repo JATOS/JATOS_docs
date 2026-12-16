@@ -1,8 +1,8 @@
 // @ts-check
 // Note: type annotations allow type checking and IDEs autocompletion
 
-const lightCodeTheme = require('prism-react-renderer/themes/github');
-const darkCodeTheme = require('prism-react-renderer/themes/dracula');
+const lightCodeTheme = require('prism-react-renderer').themes.github;
+const darkCodeTheme = require('prism-react-renderer').themes.dracula;
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -11,11 +11,14 @@ const config = {
   url: 'https://www.jatos.org',
   baseUrl: '/',
   onBrokenLinks: 'ignore',
-  onBrokenMarkdownLinks: 'warn',
+  markdown: {hooks: {onBrokenMarkdownLinks: 'warn'}},
   favicon: 'img/favicon.ico',
   organizationName: 'JATOS', // Usually your GitHub org/user name.
   projectName: 'JATOS_docs', // Usually your repo name.
   trailingSlash: false,
+  customFields: {
+    studyCatalogFeedUrl: 'https://jatos.github.io/study-catalog/studies.json',
+  },
 
   presets: [
     [
@@ -103,8 +106,8 @@ const config = {
             label: 'Documentation',
           },
           {
-            to: '/Example-Studies',
-            label: 'Example Studies',
+            to: '/Study-Catalog',
+            label: 'Study Catalog',
             position: 'left'
           },
           {
