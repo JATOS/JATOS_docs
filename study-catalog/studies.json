@@ -18,11 +18,12 @@
           "name": "Gabriele Cirulli"
         }
       ],
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/2048",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
       },
+      "minJatosVersion": "3.5.1",
       "tags": []
     },
     {
@@ -32,7 +33,7 @@
       "badges": [
         "example"
       ],
-      "description": "Try OpenAI, Anthropic, Gemini, Mistral, and local Ollama models through JATOS’ AI proxies, keeping API keys out of participant browsers and add further restrictions and quotas. Requires JATOS 4.0 or newer.",
+      "description": "Try OpenAI, Anthropic, Gemini, Mistral, and local Ollama models through JATOS’ AI proxies, keeping API keys out of participant browsers and add further restrictions and quotas.",
       "tags": [
         "AI Proxy"
       ],
@@ -40,11 +41,12 @@
         "url": "https://www.jatos.org/img/example-studies/ai_proxy_example.png",
         "alt": "AI Proxy Example screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/c45ec0f5-9291-49fc-8a6a-56e0fd2a92a0",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
-      }
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      },
+      "minJatosVersion": "4.0.0"
     },
     {
       "id": "arithmetics-with-touch-or-mouse-tracking",
@@ -58,13 +60,14 @@
         "url": "https://www.jatos.org/img/example-studies/Screenshot_arithmetics.png",
         "alt": "Mouse Tracking with Arithmetics screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "publicationUrl": "https://doi.org/10.1162/opmia00003",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/arithmetics_touch_mouse_tracking",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
       },
-      "tags": [],
-      "publicationUrl": "https://doi.org/10.1162/opmia00003"
+      "minJatosVersion": "3.5.1",
+      "tags": []
     },
     {
       "id": "audio-recording",
@@ -73,16 +76,17 @@
       "badges": [
         "example"
       ],
-      "description": "Record audio and upload as a file to JATOS. Bases on web-dictaphone and uses getUserMedia and MediaRecorder API for recording audio snippets, and The Web Audio API for visualizations. Requires JATOS 3.5.1 or newer.",
+      "description": "Record audio and upload as a file to JATOS. Bases on web-dictaphone and uses getUserMedia and MediaRecorder API for recording audio snippets, and The Web Audio API for visualizations.",
       "screenshot": {
         "url": "https://www.jatos.org/img/example-studies/audio-recording-example.png",
         "alt": "Audio Recording screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/audio-recording-example",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
       },
+      "minJatosVersion": "3.5.1",
       "tags": []
     },
     {
@@ -100,11 +104,12 @@
         "url": "https://www.jatos.org/img/example-studies/Screenshot_chat.png",
         "alt": "Batch Chat screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/batch_chat",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
-      }
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      },
+      "minJatosVersion": "3.5.1"
     },
     {
       "id": "binocular-rivalry",
@@ -118,11 +123,12 @@
         "url": "https://www.jatos.org/img/example-studies/Screenshot_binocular_rivalry.png",
         "alt": "Binocular Rivalry screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/binocular-rivalry",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
       },
+      "minJatosVersion": "3.5.1",
       "tags": []
     },
     {
@@ -136,11 +142,13 @@
         "url": "https://www.jatos.org/img/example-studies/Screenshot_bistable.png",
         "alt": "Bistable Perception screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/bistablePerception",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
       },
+      "minJatosVersion": "3.5.1",
+      "description": "Watch a video that can be perceived in two ways and report how your perception changes.",
       "tags": []
     },
     {
@@ -155,11 +163,12 @@
         "url": "https://www.jatos.org/img/example-studies/Screenshot_browser_worker_info.png",
         "alt": "Browser Information and Worker Tracking screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/browser_info_and_worker_tracking",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
       },
+      "minJatosVersion": "3.5.1",
       "tags": []
     },
     {
@@ -173,11 +182,13 @@
         "url": "https://www.jatos.org/img/example-studies/Screenshot_change_blindness.png",
         "alt": "Change Blindness screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/changeBlindness",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
       },
+      "minJatosVersion": "3.5.1",
+      "description": "Compare alternating images and try to spot what changes between them.",
       "tags": []
     },
     {
@@ -192,11 +203,12 @@
         "url": "https://www.jatos.org/img/example-studies/Screenshot_chat_with_emojis_and_markdown.png",
         "alt": "Chat with Markdown and Emojis screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/chat_assc23",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
       },
+      "minJatosVersion": "3.5.1",
       "tags": []
     },
     {
@@ -214,11 +226,12 @@
         "url": "https://www.jatos.org/img/example-studies/Screenshot_clock_drawing.png",
         "alt": "Clock Drawing screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/clock_drawing",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
-      }
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      },
+      "minJatosVersion": "3.5.1"
     },
     {
       "id": "consent-form-and-introduction-with-preview-feature",
@@ -235,11 +248,12 @@
         "url": "https://www.jatos.org/img/example-studies/Screenshot_preview_showcase.png",
         "alt": "Introduction and Consent with Preview Feature screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/preview_showcase",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
-      }
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      },
+      "minJatosVersion": "3.5.1"
     },
     {
       "id": "consent-form",
@@ -253,11 +267,12 @@
         "url": "https://www.jatos.org/img/example-studies/Screenshot_consent_form.png",
         "alt": "Simple Consent Form screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/consent_form",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
       },
+      "minJatosVersion": "3.5.1",
       "tags": []
     },
     {
@@ -275,11 +290,12 @@
         "url": "https://www.jatos.org/img/example-studies/Screenshot_dataDisplay_scatter.png",
         "alt": "Plot Data screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/DataHistogram_example",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
-      }
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      },
+      "minJatosVersion": "3.5.1"
     },
     {
       "id": "deary-liewald-with-psytoolkit",
@@ -296,11 +312,12 @@
         "url": "https://www.jatos.org/img/example-studies/Screenshot_deary_liewald_with_psytoolkit.png",
         "alt": "Deary-Liewald task with PsyToolkit screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/deary_liewald_with_psytoolkit",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
-      }
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      },
+      "minJatosVersion": "3.5.1"
     },
     {
       "id": "dot-density-metacognition",
@@ -313,11 +330,13 @@
         "url": "https://www.jatos.org/img/example-studies/Screenshot_dots_metacognition.png",
         "alt": "Dot Densitity Metacognition screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/dot-density-metacognition",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
       },
+      "minJatosVersion": "3.5.1",
+      "description": "Choose which display contains more dots, then rate your confidence in the decision.",
       "tags": []
     },
     {
@@ -327,16 +346,17 @@
       "badges": [
         "example"
       ],
-      "description": "Simple drawing app that lets you upload the image to JATOS. Requires JATOS 3.5.1 or newer.",
+      "description": "Simple drawing app that lets you upload the image to JATOS.",
       "screenshot": {
         "url": "https://www.jatos.org/img/example-studies/Screenshot_drawing-upload.png",
         "alt": "Drawing screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/drawing",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
       },
+      "minJatosVersion": "3.5.1",
       "tags": []
     },
     {
@@ -355,11 +375,12 @@
         "url": "https://www.jatos.org/img/example-studies/GroupBatchTest.png",
         "alt": "Group & Batch Test screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/group_and_batch_test",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
-      }
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      },
+      "minJatosVersion": "3.5.1"
     },
     {
       "id": "group-chat",
@@ -377,11 +398,12 @@
         "url": "https://www.jatos.org/img/example-studies/Screenshot_chat.png",
         "alt": "Group Chat screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/group_chat",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
-      }
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      },
+      "minJatosVersion": "3.5.1"
     },
     {
       "id": "hello-world",
@@ -391,11 +413,12 @@
         "example"
       ],
       "description": "Everything starts with a Hello World!",
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/hello_world",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
       },
+      "minJatosVersion": "3.5.1",
       "tags": []
     },
     {
@@ -419,11 +442,12 @@
           "name": "Thibaut Despoulain"
         }
       ],
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/blob/main/examples/hexgl.zip",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
-      }
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      },
+      "minJatosVersion": "3.5.1"
     },
     {
       "id": "intro-with-google-slides",
@@ -440,11 +464,12 @@
         "url": "https://www.jatos.org/img/example-studies/Screenshot_intro_slides.png",
         "alt": "Instructions with Google Slides screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/intro_with_slides",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
-      }
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      },
+      "minJatosVersion": "3.5.1"
     },
     {
       "id": "invaders-with-phaser",
@@ -461,11 +486,12 @@
         "url": "https://www.jatos.org/img/example-studies/Screenshot_spaceInvaders.png",
         "alt": "Invaders Game screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/invaders_game",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
-      }
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      },
+      "minJatosVersion": "3.5.1"
     },
     {
       "id": "jspsych-7-simple-reaction-time-task",
@@ -474,7 +500,7 @@
       "badges": [
         "example"
       ],
-      "description": "Go/NoGo task. Requires JATOS 3.5.1 or newer.",
+      "description": "Go/NoGo task.",
       "tags": [
         "jsPsych 7"
       ],
@@ -482,11 +508,12 @@
         "url": "https://www.jatos.org/img/example-studies/Screenshot_gonogo.png",
         "alt": "Simple Reaction Time Task screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/jspsych_7_simple_reaction_time_task",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
-      }
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      },
+      "minJatosVersion": "3.5.1"
     },
     {
       "id": "jspsych-8-examples",
@@ -495,15 +522,16 @@
       "badges": [
         "example"
       ],
-      "description": "79 different demos/examples with jsPsych. Requires JATOS 3.5.1 or newer.",
+      "description": "79 different demos/examples with jsPsych.",
       "tags": [
         "jsPsych 8"
       ],
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/d5d60e31-db4a-4c0d-ba68-934b457ea74a",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
-      }
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      },
+      "minJatosVersion": "3.10.1"
     },
     {
       "id": "jspsych-simple-reaction-time-task-with-resume-on-reload",
@@ -512,7 +540,7 @@
       "badges": [
         "example"
       ],
-      "description": "Go/NoGo task that continues the experiment where it was left after a reload in the browser. Requires JATOS 3.5.1 or newer.",
+      "description": "Go/NoGo task that continues the experiment where it was left after a reload in the browser.",
       "tags": [
         "jsPsych 8",
         "Study session"
@@ -521,11 +549,12 @@
         "url": "https://www.jatos.org/img/example-studies/Screenshot_gonogo.png",
         "alt": "Simple Reaction Time Task with Resume on Reload screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/jspsych_simple_reaction_time_task_with_resume_on_reload",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
-      }
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      },
+      "minJatosVersion": "3.5.1"
     },
     {
       "id": "lexical-decision-osexp",
@@ -543,11 +572,12 @@
         "url": "https://www.jatos.org/img/example-studies/Screenshot_osweb_lexical_decision.png",
         "alt": "Lexical Decision screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/44e1ea0b7487cbd5f278fb2f361f12ad",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
-      }
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      },
+      "minJatosVersion": "3.5.1"
     },
     {
       "id": "lexical-decision-using-jspsych",
@@ -564,11 +594,12 @@
         "url": "https://www.jatos.org/img/example-studies/Screenshot_lexicalDecision_word.png",
         "alt": "Lexical Decision screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/lexical_decision",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
-      }
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      },
+      "minJatosVersion": "3.5.1"
     },
     {
       "id": "ouvrai-vr-demo",
@@ -583,11 +614,12 @@
         "Three.js",
         "WebXR"
       ],
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/ouvrai_vr_demo",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
-      }
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      },
+      "minJatosVersion": "3.5.1"
     },
     {
       "id": "p5-js-examples",
@@ -604,11 +636,12 @@
         "url": "https://www.jatos.org/img/example-studies/p5-js-screenshot5.gif",
         "alt": "p5.js 2D Graphics Showcase screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/p5js-example",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
-      }
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      },
+      "minJatosVersion": "3.5.1"
     },
     {
       "id": "potato-compass",
@@ -625,11 +658,12 @@
         "url": "https://www.jatos.org/img/example-studies/Screenshot_potatoCompass.png",
         "alt": "Potato Compass screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/potatoCompass",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
-      }
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      },
+      "minJatosVersion": "3.5.1"
     },
     {
       "id": "prisoners-dilemma",
@@ -647,11 +681,12 @@
         "url": "https://www.jatos.org/img/example-studies/Screenshot_prisonersDilemma.png",
         "alt": "Prisoner's Dilemma screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/prisoners_dilemma",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
-      }
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      },
+      "minJatosVersion": "3.5.1"
     },
     {
       "id": "prolific-example",
@@ -665,11 +700,12 @@
         "url": "https://www.jatos.org/img/example-studies/Screenshot_consent_form.png",
         "alt": "Prolific Example screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/prolific",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
       },
+      "minJatosVersion": "3.5.1",
       "tags": []
     },
     {
@@ -679,7 +715,7 @@
       "badges": [
         "community"
       ],
-      "description": "Randomly assigns participants to condition A or B, with two components per condition. Requires JATOS 4.0 or newer.",
+      "description": "Randomly assigns participants to condition A or B, with two components per condition.",
       "tags": [
         "Batch session"
       ],
@@ -692,11 +728,12 @@
           "name": "Craig Stark"
         }
       ],
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/blob/main/examples/randomize_task_order_between_workers.jzip",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
-      }
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      },
+      "minJatosVersion": "3.5.1"
     },
     {
       "id": "randomize-tasks-between-workers",
@@ -713,11 +750,12 @@
         "url": "https://www.jatos.org/img/example-studies/Screenshot_randomization_between_workers.png",
         "alt": "Randomize Tasks Between Workers screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/randomize_between_workers",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
-      }
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      },
+      "minJatosVersion": "3.5.1"
     },
     {
       "id": "rdk",
@@ -726,7 +764,7 @@
       "badges": [
         "example"
       ],
-      "description": "Preview only: the study version and tested JATOS versions are illustrative. A random dot kinematogram (RDK) for online visual psychophysics and the use in web browsers. By Sivananda Rajananda, Hakwan Lau, Brian Odegaard (preprint). See Example Studies for the archive import instructions.",
+      "description": "A random dot kinematogram (RDK) for online visual psychophysics and the use in web browsers. By Sivananda Rajananda, Hakwan Lau, Brian Odegaard (preprint). See Example Studies for the archive import instructions.",
       "tags": [
         "jsPsych"
       ],
@@ -745,17 +783,13 @@
           "name": "Brian Odegaard"
         }
       ],
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "publicationUrl": "https://doi.org/10.1101/192377",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/rdk",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
       },
-      "studyVersion": "1.0",
-      "testedWithJatos": [
-        "3.11.1",
-        "4.0"
-      ],
-      "publicationUrl": "https://doi.org/10.1101/192377"
+      "minJatosVersion": "3.5.1"
     },
     {
       "id": "results-as-csv-example",
@@ -769,11 +803,12 @@
         "url": "https://www.jatos.org/img/example-studies/Screenshot_csv_example.png",
         "alt": "Results in CSV screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/csv_example",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
       },
+      "minJatosVersion": "3.5.1",
       "tags": []
     },
     {
@@ -792,11 +827,12 @@
         "url": "https://www.jatos.org/img/example-studies/Screenshot_osweb_reward_capture.png",
         "alt": "Attentional Capture screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/ccbea0eb0e0a54f55badacac81073fa8",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
-      }
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      },
+      "minJatosVersion": "3.5.1"
     },
     {
       "id": "saccade-eye-tracking",
@@ -805,20 +841,17 @@
       "badges": [
         "example"
       ],
-      "description": "Preview only: the study version and tested JATOS versions are illustrative. Webcam-based eye tracking with calibration, validation, live gaze visualization and recording of gaze data. Requires HTTPS or localhost.",
+      "description": "Webcam-based eye tracking with calibration, validation, live gaze visualization and recording of gaze data. Requires HTTPS or localhost.",
       "tags": [
         "Saccade.js",
         "jsPsych 8"
       ],
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/saccade_eye_tracking",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
       },
-      "studyVersion": "1.2",
-      "testedWithJatos": [
-        "4.0"
-      ]
+      "minJatosVersion": "3.5.1"
     },
     {
       "id": "self-regulation-survey",
@@ -835,11 +868,12 @@
         "url": "https://www.jatos.org/img/example-studies/Screenshot_selfRegulationSurvey.png",
         "alt": "Survey (Self Regulation) screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/self_regulation_survey",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
-      }
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      },
+      "minJatosVersion": "3.5.1"
     },
     {
       "id": "snake-game",
@@ -857,11 +891,12 @@
         "url": "https://www.jatos.org/img/example-studies/Screenshot_snakeGame.png",
         "alt": "Snake Game screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/snake_game",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
-      }
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      },
+      "minJatosVersion": "3.5.1"
     },
     {
       "id": "stroop-psychopy",
@@ -870,7 +905,7 @@
       "badges": [
         "example"
       ],
-      "description": "Stroop task. Requires JATOS 3.5.1 or newer.",
+      "description": "Stroop task.",
       "tags": [
         "PsychoPy"
       ],
@@ -878,11 +913,12 @@
         "url": "https://www.jatos.org/img/example-studies/Screenshot_stroop_psychopy.png",
         "alt": "Stroop (PsychoPy) screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/stroop_psychopy",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
-      }
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      },
+      "minJatosVersion": "3.5.1"
     },
     {
       "id": "study-group-and-batch-session",
@@ -901,11 +937,12 @@
         "url": "https://www.jatos.org/img/example-studies/ChatExample_4.png",
         "alt": "Study, Group, and Batch Session screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/study_group_batch_session",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
-      }
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      },
+      "minJatosVersion": "3.5.1"
     },
     {
       "id": "survey-js-ui-example",
@@ -922,11 +959,35 @@
         "url": "https://www.jatos.org/img/example-studies/survey-js-screenshot.png",
         "alt": "Demographic and Survey Questions screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/survey-js",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
-      }
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      },
+      "minJatosVersion": "3.5.1"
+    },
+    {
+      "id": "symbol-pair-matching-4",
+      "title": "Symbol Pair Matching",
+      "description": "Participants decide whether two shapes match across 12 randomized trials. The study records accuracy and response time for each trial.",
+      "authors": [
+        {
+          "name": "JATOS"
+        }
+      ],
+      "license": {
+        "name": "CC0-1.0"
+      },
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/refs/heads/main/examples/symbol-pair-matching.jzip",
+      "badges": [
+        "community"
+      ],
+      "tags": [
+        "visual matching",
+        "reaction time"
+      ],
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/blob/main/examples/symbol-pair-matching.jzip",
+      "minJatosVersion": "3.5.1"
     },
     {
       "id": "video-example-study",
@@ -940,11 +1001,12 @@
         "url": "https://www.jatos.org/img/example-studies/Screenshot_videoExample2.png",
         "alt": "Video screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/video_example_study",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
       },
+      "minJatosVersion": "3.5.1",
       "tags": []
     },
     {
@@ -954,16 +1016,17 @@
       "badges": [
         "example"
       ],
-      "description": "Record a video with the webcam and upload the data as a file to JATOS. Requires JATOS 3.5.1 or newer.",
+      "description": "Record a video with the webcam and upload the data as a file to JATOS.",
       "screenshot": {
         "url": "https://www.jatos.org/img/example-studies/Screenshot_video-recording.png",
         "alt": "Video Recording screenshot"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/video-recording",
       "license": {
         "name": "Apache 2.0",
-        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
       },
+      "minJatosVersion": "3.5.1",
       "tags": []
     }
   ]
