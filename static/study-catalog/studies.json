@@ -1,0 +1,970 @@
+{
+  "schemaVersion": 1,
+  "studies": [
+    {
+      "id": "2048",
+      "title": "2048 Game",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/2048.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "This addictive game is created by Gabriele Cirulli.",
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_2048Game.png",
+        "alt": "2048 Game screenshot"
+      },
+      "authors": [
+        {
+          "name": "Gabriele Cirulli"
+        }
+      ],
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      },
+      "tags": []
+    },
+    {
+      "id": "ai-proxy-example",
+      "title": "AI Proxy Example",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/ai_proxy_example.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "Try OpenAI, Anthropic, Gemini, Mistral, and local Ollama models through JATOS’ AI proxies, keeping API keys out of participant browsers and add further restrictions and quotas. Requires JATOS 4.0 or newer.",
+      "tags": [
+        "AI Proxy"
+      ],
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/ai_proxy_example.png",
+        "alt": "AI Proxy Example screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "arithmetics-with-touch-or-mouse-tracking",
+      "title": "Mouse Tracking with Arithmetics",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/arithmetics_with_touch_or_mouse_tracking.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "Following Pinheiro-Chagas, P., Dotan, D., Piazza, M., & Dehaene, S. (2017). Finger tracking reveals the covert stages of mental arithmetic. Open Mind: Discoveries in Cognitive Science, 1(1), 30–41. doi:10.1162/opmia00003",
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_arithmetics.png",
+        "alt": "Mouse Tracking with Arithmetics screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      },
+      "tags": [],
+      "publicationUrl": "https://doi.org/10.1162/opmia00003"
+    },
+    {
+      "id": "audio-recording",
+      "title": "Audio Recording",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/audio_recording.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "Record audio and upload as a file to JATOS. Bases on web-dictaphone and uses getUserMedia and MediaRecorder API for recording audio snippets, and The Web Audio API for visualizations. Requires JATOS 3.5.1 or newer.",
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/audio-recording-example.png",
+        "alt": "Audio Recording screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      },
+      "tags": []
+    },
+    {
+      "id": "batch-chat",
+      "title": "Batch Chat",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/batch_chat.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "Let members of a batch talk to each other.",
+      "tags": [
+        "Batch Session"
+      ],
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_chat.png",
+        "alt": "Batch Chat screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "binocular-rivalry",
+      "title": "Binocular Rivalry",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/binocular_rivalry.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "Using Gabor patches to demonstrate binocular rivalry with a Google Cardboard",
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_binocular_rivalry.png",
+        "alt": "Binocular Rivalry screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      },
+      "tags": []
+    },
+    {
+      "id": "bistable-perception",
+      "title": "Bistable Perception",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/bistable_perception.jzip",
+      "badges": [
+        "example"
+      ],
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_bistable.png",
+        "alt": "Bistable Perception screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      },
+      "tags": []
+    },
+    {
+      "id": "browser-info-and-worker-tracking",
+      "title": "Browser Information and Worker Tracking",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/browser_info_and_worker_tracking.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "Gets information about the participants browser, computer and location",
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_browser_worker_info.png",
+        "alt": "Browser Information and Worker Tracking screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      },
+      "tags": []
+    },
+    {
+      "id": "change-blindness",
+      "title": "Change Blindness",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/change_blindness.jzip",
+      "badges": [
+        "example"
+      ],
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_change_blindness.png",
+        "alt": "Change Blindness screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      },
+      "tags": []
+    },
+    {
+      "id": "chat-assc23",
+      "title": "Chat with Markdown and Emojis",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/chat_assc23.zip",
+      "badges": [
+        "example"
+      ],
+      "description": "Chat that builds on top of Batch Chat and adds suports for Markdown and emojis See Example Studies for the archive import instructions.",
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_chat_with_emojis_and_markdown.png",
+        "alt": "Chat with Markdown and Emojis screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      },
+      "tags": []
+    },
+    {
+      "id": "clock-drawing",
+      "title": "Clock Drawing",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/clock_drawing.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "Submit images as result data to JATOS by converting them into base64-encoded text.",
+      "tags": [
+        "jsPsych"
+      ],
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_clock_drawing.png",
+        "alt": "Clock Drawing screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "consent-form-and-introduction-with-preview-feature",
+      "title": "Introduction and Consent with Preview Feature",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/consent_form_and_introduction_with_preview_feature.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "This mobile-friendly example just has an introduction component that includes a consent text.",
+      "tags": [
+        "Preview links"
+      ],
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_preview_showcase.png",
+        "alt": "Introduction and Consent with Preview Feature screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "consent-form",
+      "title": "Simple Consent Form",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/consent_form.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "Simple example of a consent form with text and buttons ‘I agree’ and ‘Cancel’.",
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_consent_form.png",
+        "alt": "Simple Consent Form screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      },
+      "tags": []
+    },
+    {
+      "id": "data-visualization-example",
+      "title": "Plot Data",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/data_visualization_-_example.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "A slightly different use for JATOS: as a regular server to display an HTML page that displays study results.",
+      "tags": [
+        "Highcharts"
+      ],
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_dataDisplay_scatter.png",
+        "alt": "Plot Data screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "deary-liewald-with-psytoolkit",
+      "title": "Deary-Liewald task with PsyToolkit",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/deary_liewald_with_psytoolkit.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "Taken from PsyToolkit's experiment library",
+      "tags": [
+        "PsyToolkit"
+      ],
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_deary_liewald_with_psytoolkit.png",
+        "alt": "Deary-Liewald task with PsyToolkit screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "dot-density-metacognition",
+      "title": "Dot Densitity Metacognition",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/dot_density_metacognition.jzip",
+      "badges": [
+        "example"
+      ],
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_dots_metacognition.png",
+        "alt": "Dot Densitity Metacognition screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      },
+      "tags": []
+    },
+    {
+      "id": "drawing-and-upload",
+      "title": "Drawing",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/drawing_and_upload.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "Simple drawing app that lets you upload the image to JATOS. Requires JATOS 3.5.1 or newer.",
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_drawing-upload.png",
+        "alt": "Drawing screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      },
+      "tags": []
+    },
+    {
+      "id": "group-and-batch-test",
+      "title": "Group & Batch Test",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/group_and_batch_test.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "Play around with JATOS' groups, group session and batch session",
+      "tags": [
+        "Group",
+        "and Batch session"
+      ],
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/GroupBatchTest.png",
+        "alt": "Group & Batch Test screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "group-chat",
+      "title": "Group Chat",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/group_chat.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "Let members of a group talk to each other.",
+      "tags": [
+        "Group Session",
+        "Group Broadcast Message"
+      ],
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_chat.png",
+        "alt": "Group Chat screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "hello-world",
+      "title": "Hello World",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/hello_world.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "Everything starts with a Hello World!",
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      },
+      "tags": []
+    },
+    {
+      "id": "hexgl",
+      "title": "HexGL Game",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/hexgl.zip",
+      "badges": [
+        "example"
+      ],
+      "description": "Futuristic racing game by Thibaut Despoulain. See Example Studies for the archive import instructions.",
+      "tags": [
+        "HTML5",
+        "WebGL"
+      ],
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_hexgl.png",
+        "alt": "HexGL Game screenshot"
+      },
+      "authors": [
+        {
+          "name": "Thibaut Despoulain"
+        }
+      ],
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "intro-with-google-slides",
+      "title": "Instructions with Google Slides",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/intro_with_google_slides.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "Use Google Slides to make an quick, easy and versatile instruction page. Might not be the prettiest, but it does the job.",
+      "tags": [
+        "Google Slides"
+      ],
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_intro_slides.png",
+        "alt": "Instructions with Google Slides screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "invaders-with-phaser",
+      "title": "Invaders Game",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/invaders_with_phaser.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "Classical arcade game. From Phaser's examples page.",
+      "tags": [
+        "phaser.io"
+      ],
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_spaceInvaders.png",
+        "alt": "Invaders Game screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "jspsych-7-simple-reaction-time-task",
+      "title": "Simple Reaction Time Task",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/jspsych_7_simple_reaction_time_task.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "Go/NoGo task. Requires JATOS 3.5.1 or newer.",
+      "tags": [
+        "jsPsych 7"
+      ],
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_gonogo.png",
+        "alt": "Simple Reaction Time Task screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "jspsych-8-examples",
+      "title": "jsPsych 8 Examples",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/jspsych_8_examples.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "79 different demos/examples with jsPsych. Requires JATOS 3.5.1 or newer.",
+      "tags": [
+        "jsPsych 8"
+      ],
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "jspsych-simple-reaction-time-task-with-resume-on-reload",
+      "title": "Simple Reaction Time Task with Resume on Reload",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/jspsych_simple_reaction_time_task_with_resume_on_reload.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "Go/NoGo task that continues the experiment where it was left after a reload in the browser. Requires JATOS 3.5.1 or newer.",
+      "tags": [
+        "jsPsych 8",
+        "Study session"
+      ],
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_gonogo.png",
+        "alt": "Simple Reaction Time Task with Resume on Reload screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "lexical-decision-osexp",
+      "title": "Lexical Decision",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/lexical-decision.osexp.zip",
+      "badges": [
+        "example"
+      ],
+      "description": "An example of running OpenSesame experiments with JATOS via OSWeb. See Example Studies for the archive import instructions.",
+      "tags": [
+        "OpenSesame",
+        "OSWeb"
+      ],
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_osweb_lexical_decision.png",
+        "alt": "Lexical Decision screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "lexical-decision-using-jspsych",
+      "title": "Lexical Decision",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/lexical_decision_(using_jspsych).zip",
+      "badges": [
+        "example"
+      ],
+      "description": "Participants classify whether a string of letters is a word or a nonword. From factorsdb. See Example Studies for the archive import instructions.",
+      "tags": [
+        "jsPsych"
+      ],
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_lexicalDecision_word.png",
+        "alt": "Lexical Decision screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "ouvrai-vr-demo",
+      "title": "VR Target Touch (Ouvrai)",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/ouvrai_vr_demo.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "Ouvrai Example: touch three targets with a VR controller, or try the mouse preview on desktop. Adapted from Ouvrai’s reaching template. VR requires HTTPS and a WebXR-capable headset browser.",
+      "tags": [
+        "Ouvrai",
+        "Three.js",
+        "WebXR"
+      ],
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "p5-js-examples",
+      "title": "p5.js 2D Graphics Showcase",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/p5.js_examples.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "p5.js is a graphics library to easily create 2D and 3D graphics without deeper knowledge of how those graphics are rendered. Additionally one can add user interaction, video, sound, or capture from the webcam or the mic. Have a look at their example section.",
+      "tags": [
+        "p5.js"
+      ],
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/p5-js-screenshot5.gif",
+        "alt": "p5.js 2D Graphics Showcase screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "potato-compass",
+      "title": "Potato Compass",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/potato_compass.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "Drag & drop elements.",
+      "tags": [
+        "interact.js"
+      ],
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_potatoCompass.png",
+        "alt": "Potato Compass screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "prisoners-dilemma",
+      "title": "Prisoner's Dilemma",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/prisoners_dilemma.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "Game in which two workers interact with each other in the same study run.",
+      "tags": [
+        "Group Study",
+        "Group Direct Messaging"
+      ],
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_prisonersDilemma.png",
+        "alt": "Prisoner's Dilemma screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "prolific-example",
+      "title": "Prolific Example",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/prolific_example.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "Example on how to redirect in the end of the study back to Prolific",
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_consent_form.png",
+        "alt": "Prolific Example screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      },
+      "tags": []
+    },
+    {
+      "id": "randomize-task-order-between-workers",
+      "title": "Randomize (Multi-component) Tasks Between Workers",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/randomize_task_order_between_workers.jzip",
+      "badges": [
+        "community"
+      ],
+      "description": "Randomly assigns participants to condition A or B, with two components per condition. Requires JATOS 4.0 or newer.",
+      "tags": [
+        "Batch session"
+      ],
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_randomization_between_workers.png",
+        "alt": "Randomize (Multi-component) Tasks Between Workers screenshot"
+      },
+      "authors": [
+        {
+          "name": "Craig Stark"
+        }
+      ],
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "randomize-tasks-between-workers",
+      "title": "Randomize Tasks Between Workers",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/randomize_tasks_between_workers.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "Template to randomly assign participants to conditions A, B, or C (with fixed numbers for each condition).",
+      "tags": [
+        "Batch session"
+      ],
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_randomization_between_workers.png",
+        "alt": "Randomize Tasks Between Workers screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "rdk",
+      "title": "Random Dot Kinematogram",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/rdk.zip",
+      "badges": [
+        "example"
+      ],
+      "description": "Preview only: the study version and tested JATOS versions are illustrative. A random dot kinematogram (RDK) for online visual psychophysics and the use in web browsers. By Sivananda Rajananda, Hakwan Lau, Brian Odegaard (preprint). See Example Studies for the archive import instructions.",
+      "tags": [
+        "jsPsych"
+      ],
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_rdk.png",
+        "alt": "Random Dot Kinematogram screenshot"
+      },
+      "authors": [
+        {
+          "name": "Sivananda Rajananda"
+        },
+        {
+          "name": "Hakwan Lau"
+        },
+        {
+          "name": "Brian Odegaard"
+        }
+      ],
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      },
+      "studyVersion": "1.0",
+      "testedWithJatos": [
+        "3.11.1",
+        "4.0"
+      ],
+      "publicationUrl": "https://doi.org/10.1101/192377"
+    },
+    {
+      "id": "results-as-csv-example",
+      "title": "Results in CSV",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/results_as_csv_example.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "Simple example of how to store results in CSV format.",
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_csv_example.png",
+        "alt": "Results in CSV screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      },
+      "tags": []
+    },
+    {
+      "id": "reward-capture-osexp",
+      "title": "Attentional Capture",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/reward_capture.osexp.zip",
+      "badges": [
+        "example"
+      ],
+      "description": "Standard task to show how to use OSWeb with JATOS. See Example Studies for the archive import instructions.",
+      "tags": [
+        "OpenSesame",
+        "OSWeb"
+      ],
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_osweb_reward_capture.png",
+        "alt": "Attentional Capture screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "saccade-eye-tracking",
+      "title": "Webcam Eye Tracking with SaccadeJS",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/saccade_eye_tracking.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "Preview only: the study version and tested JATOS versions are illustrative. Webcam-based eye tracking with calibration, validation, live gaze visualization and recording of gaze data. Requires HTTPS or localhost.",
+      "tags": [
+        "Saccade.js",
+        "jsPsych 8"
+      ],
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      },
+      "studyVersion": "1.2",
+      "testedWithJatos": [
+        "4.0"
+      ]
+    },
+    {
+      "id": "self-regulation-survey",
+      "title": "Survey (Self Regulation)",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/self_regulation_survey.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "A standard questionnaire. Taken from expfactory.",
+      "tags": [
+        "JQuery Form"
+      ],
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_selfRegulationSurvey.png",
+        "alt": "Survey (Self Regulation) screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "snake-game",
+      "title": "Snake Game",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/snake_game.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "Multiplayer real-time snake game.",
+      "tags": [
+        "Group Study",
+        "Group Broadcast Message"
+      ],
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_snakeGame.png",
+        "alt": "Snake Game screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "stroop-psychopy",
+      "title": "Stroop (PsychoPy)",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/stroop_(psychopy).jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "Stroop task. Requires JATOS 3.5.1 or newer.",
+      "tags": [
+        "PsychoPy"
+      ],
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_stroop_psychopy.png",
+        "alt": "Stroop (PsychoPy) screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "study-group-and-batch-session",
+      "title": "Study, Group, and Batch Session",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/study__group__and_batch_session.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "See JATOS’ three different session types in action.",
+      "tags": [
+        "Study",
+        "Group",
+        "and Batch session data"
+      ],
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/ChatExample_4.png",
+        "alt": "Study, Group, and Batch Session screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "survey-js-ui-example",
+      "title": "Demographic and Survey Questions",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/survey.js_ui_example.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "SurveyJS is an easy to use library with a great online interface to create surveys and questionaires.",
+      "tags": [
+        "SurveyJS"
+      ],
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/survey-js-screenshot.png",
+        "alt": "Demographic and Survey Questions screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      }
+    },
+    {
+      "id": "video-example-study",
+      "title": "Video",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/video_example_study.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "Shows how to embed a video with HTML 5 by using the browsers video player, YouTube, or the video.js JavaScript library.",
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_videoExample2.png",
+        "alt": "Video screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      },
+      "tags": []
+    },
+    {
+      "id": "video-recording",
+      "title": "Video Recording",
+      "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/video_recording.jzip",
+      "badges": [
+        "example"
+      ],
+      "description": "Record a video with the webcam and upload the data as a file to JATOS. Requires JATOS 3.5.1 or newer.",
+      "screenshot": {
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_video-recording.png",
+        "alt": "Video Recording screenshot"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+      },
+      "tags": []
+    }
+  ]
+}

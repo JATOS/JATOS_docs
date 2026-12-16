@@ -73,7 +73,7 @@ New users authenticating via OIDC are created automatically. OIDC user accounts 
 
 ### ORCID
 
-JATOS supports [ORCID Sign-In](https://info.orcid.org/documentation/features/public-api/orcid-as-a-sign-in-option-to-your-system/). To enable, set your ORCID *client ID* and *client secret* in the configuration. See [how to obtain these](https://info.orcid.org/documentation/integration-guide/registering-a-public-api-client/) and [how to configure JATOS](JATOS_Configuration.html#orcid-orcidorg-authentication).
+JATOS supports [ORCID Sign-In](https://info.orcid.org/documentation/features/public-api/orcid-as-a-sign-in-option-to-your-system/). To enable, set your ORCID *client ID* and *client secret* in the configuration. See [how to obtain these](https://info.orcid.org/documentation/integration-guide/registering-a-public-api-client/) and [how to configure JATOS](JATOS_Configuration.html#orcid-authentication).
 
 New users authenticating via ORCID are created automatically. ORCID user accounts cannot be added manually by an Admin.
 

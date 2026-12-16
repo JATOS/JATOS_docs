@@ -144,7 +144,7 @@ Or with command-line arguments:
 
 ## [Optional] Backup
 
-The easiest way to back up is to have JATOS users export their own data using the [export function for result data](Manage-results.html). Encourage everyone to export their data regularly.
+The easiest way to back up is to have JATOS users export their own data using the [export function for result data](Manage-Results.html). Encourage everyone to export their data regularly.
 
 If you want to set up regular backups for all JATOS data, you need to back up several parts to fully restore JATOS later.
 

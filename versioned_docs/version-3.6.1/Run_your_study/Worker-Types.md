@@ -14,7 +14,7 @@ Following Amazon Mechanical Turk’s terminology, a worker in JATOS is a person 
 | **Created when?** | Together with the JATOS user | When you create the link | When you create the link | On-the-fly whenever someone uses the link | On-the-fly whenever someone uses the link | On-the-fly after a MTurk worker clicked on the HIT link |
 | **Repeat the same study with the same link** | (has no links) | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span>(keeps the same worker) | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span>(creates a new worker each time)| <span className="glyphicon glyphicon-ok-sign"></span> |
 | **Run different studies with the same worker** | <span className="glyphicon glyphicon-ok-sign"></span> | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span> |
-| **Supports [preview of studies](Worker-Types.html#preview-links)** | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span> | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span> | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-remove-sign"></span> |
+| **Supports [preview of studies](Restricting-study-flow.html#preview-links)** | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span> | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span> | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-remove-sign"></span> |
 | **Possible bulk creation** | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span> | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-remove-sign"></span> |
 | **Run [group studies](Example-Group-Studies)** | <span className="glyphicon glyphicon-ok-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span> |
 
@@ -28,7 +28,7 @@ Jatos workers run a study (or any of its components individually) by clicking on
 
 ## <span className="glyphicon glyphicon-leaf glyphicon-personal-single"></span> Personal Single Worker 
 
-With a Personal Single link **a study can be run only once** ([*But see Preview Links](#preview-links)). You can think of them as _personalized links with single access_. Each Personal Single link corresponds a Personal Single worker.
+With a Personal Single link **a study can be run only once** ([*But see Preview Links](Restricting-study-flow.html#preview-links)). You can think of them as _personalized links with single access_. Each Personal Single link corresponds a Personal Single worker.
 
 Usually you would send a Personal Single link to workers that you contact individually. Each link can be personalized with a **Comment** you provide while creating it (e.g. by providing a pseudonym).
 
@@ -47,7 +47,7 @@ You could send _Personal Multiple_ links to your pilot workers. Each link can be
 
 ## <span className="glyphicon glyphicon-glass glyphicon-general-single"></span> General Single Worker
 
-This link type can be used **many times by different participants to run a study but only once per browser** ([*But see Preview Links](#preview-links)). Each time the link is used a new General Single worker is created on-the-fly.
+This link type can be used **many times by different participants to run a study but only once per browser** ([*But see Preview Links](Restricting-study-flow.html#preview-links)). Each time the link is used a new General Single worker is created on-the-fly.
 
 You could distribute a _General Single_ link through twitter, a mailing list or posting it on a public website. It is essentially useful for cases where you want to collect data from a large number of workers. 
 

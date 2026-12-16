@@ -1,6 +1,6 @@
 ---
 title: Support us 
-slug: /Support-us.html
+slug: /Support-us
 hide_table_of_contents: true
 ---
 

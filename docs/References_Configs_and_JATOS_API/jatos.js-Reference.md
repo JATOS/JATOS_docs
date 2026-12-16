@@ -459,7 +459,7 @@ jatos.log("Log this message in JATOS' log file");
 
 ### `jatos.catchAndLogErrors`
 
-Convenience function that sends all 'error' and 'unhandledrejection' events and `console.error` and `console.warn` calls to [JATOS' server log](Troubleshooting.html#read-log-file-in-the-browser). This is useful for debugging.
+Convenience function that sends all 'error' and 'unhandledrejection' events and `console.error` and `console.warn` calls to [JATOS' server log](Troubleshooting.html#reading-log-files-in-the-browser). This is useful for debugging.
 
 **Example**
 
@@ -471,7 +471,7 @@ jatos.catchAndLogErrors();
 
 ### `jatos.addJatosIds`
 
-Convenience function that adds some [IDs](jatos.js-Reference.html#ids) (study code, study ID, study title, batch ID, batch title, component ID, component position, component title, worker ID, study result ID, component result ID, group result ID, group member ID) to an object.
+Convenience function that adds some [IDs](jatos.js-Reference.html#id-variables) (study code, study ID, study title, batch ID, batch title, component ID, component position, component title, worker ID, study result ID, component result ID, group result ID, group member ID) to an object.
 
   * `@param {object} [obj]` - Object to which the IDs will be added.
 
@@ -508,7 +508,7 @@ jatos.setHeartbeatPeriod(30000); // Sets to a heartbeat every 30 seconds
 
 ### `jatos.setStudySessionData`
 
-**If you want to just write into the study session, this function is not what you need.** If you want to write something into the study session, just write into the [`jatos.studySessionData`](jatos.js-Reference.html#studys-session-data) object.
+**If you want to just write into the study session, this function is not what you need.** If you want to write something into the study session, just write into the [`jatos.studySessionData`](jatos.js-Reference.html#jatosstudysessiondata) object.
 
 Posts Study Session data to the JATOS server. This function sets the study session data and **sends it to the JATOS server for safe storage**. This is done automatically whenever a component finishes. But sometimes it is necessary to trigger this manually, e.g., in a very long-running component, one might want to store the session data intermediately. It offers callbacks, either as parameters or via a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise), to signal success or failure in the transfer.
 
@@ -1835,7 +1835,7 @@ Tries to join a group and, if successful, opens the group channel (which is most
 
 Sends a message to all group members with an open group channel. Use `jatos.sendGroupMsgTo` to send a message to a particular member.
 
-Between group members, data can be exchanged in two fundamentally different ways: `sendGroupMsg`/`sendGroupMsgTo` or the [Group Session](#functions-to-access-the-group-session). The main difference is that the Group Session is stored in the JATOS database on the server side, while with `sendGroupMsg`/`sendGroupMsgTo`, the data are only relayed on the server side but are never stored. For example, if a worker reloads the page, all prior messages sent by `sendGroupMsg`/`sendGroupMsgTo` will be lost. On the other hand, everything stored in the Group Session will be restored. However, this storage of the Group Session in JATOS comes at the cost of being (slightly) slower. Which option to choose depends mostly on your study design. If you expect your workers to have an unreliable Internet connection or to reload the page, you should use the Group Session. If you just want to 'stream' current data to other members, use `sendGroupMsg`/`sendGroupMsgTo`.
+Between group members, data can be exchanged in two fundamentally different ways: `sendGroupMsg`/`sendGroupMsgTo` or the [Group Session](#group-session-functions). The main difference is that the Group Session is stored in the JATOS database on the server side, while with `sendGroupMsg`/`sendGroupMsgTo`, the data are only relayed on the server side but are never stored. For example, if a worker reloads the page, all prior messages sent by `sendGroupMsg`/`sendGroupMsgTo` will be lost. On the other hand, everything stored in the Group Session will be restored. However, this storage of the Group Session in JATOS comes at the cost of being (slightly) slower. Which option to choose depends mostly on your study design. If you expect your workers to have an unreliable Internet connection or to reload the page, you should use the Group Session. If you just want to 'stream' current data to other members, use `sendGroupMsg`/`sendGroupMsgTo`.
 
   * `@param {object} msg` - Any JavaScript object.
 
@@ -2013,9 +2013,9 @@ if(jatos.isGroupOpen()) {
 
 ## Group Session Functions
 
-The Group Session is one of three ways to communicate between members of a group. The others are direct messaging (with [jatos.sendGroupMsgTo](#jatossendgroupmsgtorecipient-msg)) and broadcast messaging ([jatos.sendGroupMsg](#jatossendgroupmsgmsg)) (or: [more general information about the different session types](/Session-Data-Three-Types.html)).
+The Group Session is one of three ways to communicate between members of a group. The others are direct messaging (with [jatos.sendGroupMsgTo](#jatossendgroupmsgto)) and broadcast messaging ([jatos.sendGroupMsg](#jatossendgroupmsg)) (or: [more general information about the different session types](/Session-Data-Three-Types.html)).
 
-In contrast to the [Batch Session](#functions-to-access-the-batch-session), the Group Session doesn't work from the start of a component. To use the Group Session, you have to join a group ([with jatos.joinGroup](#jatosjoingroupcallbacks)). There, you can also define an `onGroupSession` callback that gets called each time the Group Session changes, regardless of the origin of the change.
+In contrast to the [Batch Session](#batch-session-functions), the Group Session doesn't work from the start of a component. To use the Group Session, you have to join a group ([with jatos.joinGroup](#jatosjoingroup)). There, you can also define an `onGroupSession` callback that gets called each time the Group Session changes, regardless of the origin of the change.
 
 The Group Session is stored in JATOS' database on the server side. This means that all changes in the Group Session have to be synchronized between the client and the server. This is done via the group channel. Therefore, all writing functions (`add`, `remove`, `clear`, `replace`, `copy`, `move`, `set`, `setAll`) can be paired with callback functions that will signal success or failure in the client-server sync. These callback functions can either be passed as parameters to `jatos.groupSession.[function_name]` or via a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise).
 

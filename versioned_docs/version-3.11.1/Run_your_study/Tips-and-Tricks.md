@@ -109,7 +109,7 @@ You can artificially throttle network speed using the Developer Tools in [Firefo
 **Solutions:**
 
 1.  **Use [study links with confirmation](Run-your-Study-with-Study-Links#study-link--study-entry-page-for-confirmation):** Choose the 'Confirm First' version of the study link. This link displays a "study entry" page before the actual study begins, and this entry page can be opened multiple times without invalidating the underlying single-use link.
-2.  **[Allow preview](Restricting-study-flow#allow-preview):** You can continue using Personal/General Single links and enable a [preview link](Restricting-study-flow#preview-links). This allows participants to open the *first component* of your study as many times as they wish. The single-use restriction then applies only to subsequent components.
+2.  **[Allow preview](Restricting-study-flow#allow-preview):** You can continue using Personal/General Single links and enable a [preview link](Restricting-study-flow#allow-preview). This allows participants to open the *first component* of your study as many times as they wish. The single-use restriction then applies only to subsequent components.
 
 ### HTTP 431: Request Header Fields Too Large
 

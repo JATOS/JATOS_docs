@@ -85,7 +85,7 @@ play.server.akka.requestTimeout = 100s
 JATOS can be configured to use a base path with `jatos.urlBasePath`. For example, if your host is _www.example.org_ and JATOS runs under _mybasepath_, all URLs start with _www.example.org/mybasepath/_.
 
 **The path must always start and end with a "/".**  
-If you add a base path, adjust all absolute paths to study assets in your HTML and JavaScript files, or use [relative paths](Adapt-pre-written-code-to-run-it-in-JATOS#create-the-study-in-jatos) (recommended).
+If you add a base path, adjust all absolute paths to study assets in your HTML and JavaScript files, or use [relative paths](Adapt-pre-written-code-to-run-it-in-JATOS#add-the-study-in-your-local-jatos) (recommended).
 
 **Config file:**
 ~~~shell

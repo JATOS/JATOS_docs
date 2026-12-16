@@ -12,7 +12,7 @@ If you want to dive right into the _jatos.js_ reference:
 
 * [_jatos.js_ functions for group studies](jatos.js-Reference.html#group-functions)
 * [_jatos.js_ group variables](jatos.js-Reference.html#group-variables)
-* [_jatos.js_ Group Session functions](jatos.js-Reference.html#functions-to-access-the-group-session)
+* [_jatos.js_ Group Session functions](jatos.js-Reference.html#group-session-functions)
 
 ---
 
@@ -67,4 +67,4 @@ Members can send messages to all other members of the same group using [`jatos.s
 
 ### Group Session
 
-The Group Session is one of the [three types of session that JATOS provides](Session-Data-Three-Types.html). Members can access Group Session data with the [Group Session functions](jatos.js-Reference.html#functions-to-access-the-group-session). Group Session data is stored in JATOS' database **only while the group is active** and is deleted when the group finishes. Communication via Group Session is slower but more reliable than group messaging. If a member has an unstable internet connection or reloads the page, the Group Session will be automatically restored when the group channel is reopened. In the [Prisoner's Dilemma Example Study](/Example-Studies), workers communicate via Group Session data, since a dropped message (direct or broadcast messaging) could result in important information loss.
+The Group Session is one of the [three types of session that JATOS provides](Session-Data-Three-Types.html). Members can access Group Session data with the [Group Session functions](jatos.js-Reference.html#group-session-functions). Group Session data is stored in JATOS' database **only while the group is active** and is deleted when the group finishes. Communication via Group Session is slower but more reliable than group messaging. If a member has an unstable internet connection or reloads the page, the Group Session will be automatically restored when the group channel is reopened. In the [Prisoner's Dilemma Example Study](/Example-Studies), workers communicate via Group Session data, since a dropped message (direct or broadcast messaging) could result in important information loss.

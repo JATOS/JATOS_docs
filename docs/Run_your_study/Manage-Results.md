@@ -112,7 +112,7 @@ You can show and hide the columns displayed in the table using the drop-down men
   * **Files (size)** - (Component Results only) - A list of the uploaded result files with their sizes in brackets.
   * **State**
       * Possible states for *study results* are:
-          * **PRE** - [Preview of study](Restricting-study-flow.html#preview-links) (exists only for PersonalSingleWorker and GeneralSingleWorker).
+          * **PRE** - [Preview of study](Restricting-study-flow.html#allow-preview) (exists only for PersonalSingleWorker and GeneralSingleWorker).
           * **STARTED** - Study started.
           * **DATA_RETRIEVED** - The very beginning of the study. This means the first component of the study was loaded in the worker's browser and began running (it literally means the browser requested the initialization data).
           * **FINISHED** - Study finished. All result data and files sent by the study in the browser were safely stored in JATOS.

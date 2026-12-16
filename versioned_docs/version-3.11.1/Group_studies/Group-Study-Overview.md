@@ -4,7 +4,7 @@ slug: /Group-Studies-Overview
 sidebar_position: 1
 ---
 
-In a group study, workers who belong to the same group can communicate with each other. JATOS supports different types of groups. For example, a group can have a fixed number of workers, as in the [Prisoner's Dilemma](Example-Studies), where exactly two workers play together. At the other end of the spectrum is the [Snake game](Example-Studies), which uses an open group with multiple workers.
+In a group study, workers who belong to the same group can communicate with each other. JATOS supports different types of groups. For example, a group can have a fixed number of workers, as in the [Prisoner's Dilemma](/Example-Studies), where exactly two workers play together. At the other end of the spectrum is the [Snake game](/Example-Studies), which uses an open group with multiple workers.
 
 ### How to Run a Group Study Multiple Times in the Same Browser
 

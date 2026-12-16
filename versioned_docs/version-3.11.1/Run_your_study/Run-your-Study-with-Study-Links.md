@@ -157,4 +157,4 @@ A batch is also where [JATOS groups](Write-Group-Studies-I-Setup) are managed. H
 
 ![Groups table](/img/v39x/groups_view.png)
 
-More information about group studies you can get in the [Overview](Group-Study-Overview).
+More information about group studies you can get in the [Overview](Group-Studies-Overview).

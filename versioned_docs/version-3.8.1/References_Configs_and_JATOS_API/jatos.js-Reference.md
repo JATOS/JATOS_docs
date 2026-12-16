@@ -248,7 +248,7 @@ jatos.waitSendDataOverlayConfig = { text: "Enviando datos. Espere." };
 
 Defines callback function that _jatos.js_ will call when it's finished initialising.
 
-* _@param {function} callback_ - function to be called after _jatos.js_' initialization is done
+* _@param \{function} callback_ - function to be called after _jatos.js_' initialization is done
 
 **Example**
 
@@ -263,14 +263,14 @@ jatos.onLoad(function() {
 
 Adds a button to the document that if pressed calls _jatos.abortStudy_ (which cancels the study run and deletes all result data and files). By default this button is in the bottom-right corner but this and other properties can be configured.
 
-* _@param {object optional} config_ - Config object
-  * _@param {string optional} text_ - Button text (Default: 'Cancel')
-  * _@param {boolean optional} confirm_ - Should the worker be asked for confirmation? (Default: true)
-  * _@param {string optional} confirmText_ - Confirmation text (Default: 'Do you really want to cancel this study?')
-  * _@param {string optional} tooltip_ - Tooltip text (Default: 'Cancels this study and deletes all already submitted data')
-  * _@param {string optional} msg_ - Message to be send back to JATOS to be logged (Default: 'Worker decided to abort')
-  * _@param {string optional} style_ - Additional CSS styles
-  * _@param {function optional} action_ - Which function should be called in the end. Default is jatos.abortStudy.
+* _@param \{object optional} config_ - Config object
+  * _@param \{string optional} text_ - Button text (Default: 'Cancel')
+  * _@param \{boolean optional} confirm_ - Should the worker be asked for confirmation? (Default: true)
+  * _@param \{string optional} confirmText_ - Confirmation text (Default: 'Do you really want to cancel this study?')
+  * _@param \{string optional} tooltip_ - Tooltip text (Default: 'Cancels this study and deletes all already submitted data')
+  * _@param \{string optional} msg_ - Message to be send back to JATOS to be logged (Default: 'Worker decided to abort')
+  * _@param \{string optional} style_ - Additional CSS styles
+  * _@param \{function optional} action_ - Which function should be called in the end. Default is jatos.abortStudy.
 
 **Examples**
 
@@ -321,7 +321,7 @@ Adds a button to the document that if pressed calls _jatos.abortStudy_ (which ca
 
 Convenience function that adds or cancels a warning popup that will be shown by the browser to the worker who attempts to reload the page or close the browser (tab). By default this is turned on for components that are not 'reloadable'. Modern browsers do not allow to change the message of this popup. This works only if at least one user action happend in the window, e.g. mouse click (https://developer.mozilla.org/en-US/docs/Web/API/Window/beforeunload_event).
 
-* _@param {boolean} show_ - If true the warning will be shown - if false a	previously added warning will be canceled
+* _@param \{boolean} show_ - If true the warning will be shown - if false a	previously added warning will be canceled
 
 **Example**
 
@@ -336,11 +336,11 @@ jatos.showBeforeUnloadWarning(true);
 
 Convenience function that shows a text and an image in the center of the screen. By default the text is 'Please wait.' and the image is an spinning wheel.
 
-* _@param {object optional} config_ - Config object
-  * _@param {string optional} text_ - Text to be shown. Default is "Please wait".
-  * _@param {string optional} imgUrl_ - URL of the image. Default is a spinning wheel.
-  * _@param {string optional} showImg_ - If true the image is shown - otherwise not. Default is true.
-  * _@param {string optional} style_ - Additional CSS styles
+* _@param \{object optional} config_ - Config object
+  * _@param \{string optional} text_ - Text to be shown. Default is "Please wait".
+  * _@param \{string optional} imgUrl_ - URL of the image. Default is a spinning wheel.
+  * _@param \{string optional} showImg_ - If true the image is shown - otherwise not. Default is true.
+  * _@param \{string optional} style_ - Additional CSS styles
 
 **Examples**
 
@@ -386,7 +386,7 @@ DEPRECATED - use the specific function's error callback or Promise function inst
 
 Defines a callback function that is to be called in case _jatos.js_ produces an error.
 
-* _@param {function} callback_ - Function to be called in case of an error
+* _@param \{function} callback_ - Function to be called in case of an error
 
 **Example**
 
@@ -401,7 +401,7 @@ jatos.onError(alert);
 
 Sends a message to be logged back to the JATOS server where it will be logged in JATOS' log file.
 
-* _@param {string} logMsg_ - The messages to be logged
+* _@param \{string} logMsg_ - The messages to be logged
 
 **Example**
 
@@ -425,7 +425,7 @@ jatos.catchAndLogErrors();
 
 Convenience function that adds some [IDs](jatos.js-Reference.html#ids) (study code, study ID, study title, batch ID, batch title, component ID, component position, component title, worker ID, study result ID, component result ID, group result ID, group member ID) to the given object.
 
-* _@param {object} obj_ - Object to which the IDs will be added
+* _@param \{object} obj_ - Object to which the IDs will be added
 
 **Example**
 
@@ -439,7 +439,7 @@ jatos.addJatosIds(resultData);
 
 Every running component sends regularly a HTTP request (the heartbeat) back to the JATOS server. This signals that it is still running. As soon as the browser tab running the component is closed the heartbeat ceases. The time of the last heartbeat is visible in the GUI, in the study results page in the 'Last Seen' row. This way you can easily see if a worker is still running your study or if (and when) he abandonend it. By default the heartbeat period is 2 minutes. By careful not to set the period too low (few seconds or even milliseconds) since it might overload your network or your JATOS server.
 
-* _@param {number} heartbeatPeriod_ - Time period between two heartbeats in milliseconds
+* _@param \{number} heartbeatPeriod_ - Time period between two heartbeats in milliseconds
 
 **Example**
 
@@ -454,10 +454,10 @@ jatos.setHeartbeatPeriod(60000); // Sets to a heartbeat every minute
 
 Posts Study Session data to the JATOS server. This function sets the study session data and **sends it to the JATOS server for safe storage**. This is done automatically whenever a component finishes. But sometimes it is necessary to trigger this manually, e.g. in a very long-running component one might want to store the session intermediately. It offers callbacks, either as parameters or via a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise), to signal success or failure in the transfer.
 
-* _@param {object} sessionData_ - object to be submitted
-* _@param {optional function} onSuccess_ - Function to be called after this function is finished
-* _@param {optional function} onFail_ - Function to be called after if this this functions fails
-* _@return {Promise}_
+* _@param \{object} sessionData_ - object to be submitted
+* _@param \{optional function} onSuccess_ - Function to be called after this function is finished
+* _@param \{optional function} onFail_ - Function to be called after if this this functions fails
+* _@return \{Promise}_
 
 **Example**
 
@@ -476,15 +476,15 @@ Finishes the currently running component and starts the component with the given
 There are two versions: with or without message
 
 1. Without message:
-	* _@param {number} componentIdOrUuid_ - ID or UUID of the component to start
-   * _@param {optional object} resultData_ - String or object that will be sent as result data. An object will be serialized to JSON (stringify).
-   * _@param {optional function} onError_ - Callback function if fail
+	* _@param \{number} componentIdOrUuid_ - ID or UUID of the component to start
+   * _@param \{optional object} resultData_ - String or object that will be sent as result data. An object will be serialized to JSON (stringify).
+   * _@param \{optional function} onError_ - Callback function if fail
 
 1. With message:
-	 * _@param {number} componentIdOrUuid_ - ID or UUID of the component to start
-	 * _@param {optional object} resultData_ - String or object that will be sent as result data. An object will be serialized to JSON (stringify).
-	 * _@param {optional string} message_ - Message that should be logged (max 255 chars)
-	 * _@param {optional function} onError_ - Callback function if fail
+	 * _@param \{number} componentIdOrUuid_ - ID or UUID of the component to start
+	 * _@param \{optional object} resultData_ - String or object that will be sent as result data. An object will be serialized to JSON (stringify).
+	 * _@param \{optional string} message_ - Message that should be logged (max 255 chars)
+	 * _@param \{optional function} onError_ - Callback function if fail
 
 **Examples**
 
@@ -523,16 +523,16 @@ There are two versions: with or without message
 
 1. Without message
 
-   * _@param {number} componentPos_ - Position of the component to start
-   * _@param {optional object} resultData_ - String or object that will be sent as result data. An object will be serialized to JSON (stringify).
-   * _@param {optional function} onError_ - Callback function if fail
+   * _@param \{number} componentPos_ - Position of the component to start
+   * _@param \{optional object} resultData_ - String or object that will be sent as result data. An object will be serialized to JSON (stringify).
+   * _@param \{optional function} onError_ - Callback function if fail
 
 1. With message
 
-   * _@param {number} componentPos_ - Position of the component to start
-	 * _@param {optional object or string} resultData_ - String or object that will be sent as result data. An object will be serialized to JSON (stringify).
-	 * _@param {optional string} message_ - Message that should be logged (max 255 chars)
-	 * _@param {optional function} onError_ - Callback function if fail
+   * _@param \{number} componentPos_ - Position of the component to start
+	 * _@param \{optional object or string} resultData_ - String or object that will be sent as result data. An object will be serialized to JSON (stringify).
+	 * _@param \{optional string} message_ - Message that should be logged (max 255 chars)
+	 * _@param \{optional function} onError_ - Callback function if fail
 
 **Examples**
 
@@ -565,16 +565,16 @@ There are two versions: with or without message
 
 1. Without message
 
-   * _@param {string} title - Title of the component to start
-   * _@param {optional object} resultData_ - String or object that will be sent as result data. An object will be serialized to JSON (stringify). 
-   * _@param {optional function} onError_ - Callback function if fail
+   * _@param \{string} title - Title of the component to start
+   * _@param \{optional object} resultData_ - String or object that will be sent as result data. An object will be serialized to JSON (stringify).
+   * _@param \{optional function} onError_ - Callback function if fail
 
 1. With message
 
-   * _@param {string} title - Title of the component to start
-   * _@param {optional object or string} resultData_ - String or object that will be sent as result data. An object will be serialized to JSON (stringify). 
-   * _@param {optional string} message_ - Message that should be logged (max 255 chars)
-   * _@param {optional function} onError_ - Callback function if fail
+   * _@param \{string} title - Title of the component to start
+   * _@param \{optional object or string} resultData_ - String or object that will be sent as result data. An object will be serialized to JSON (stringify).
+   * _@param \{optional string} message_ - Message that should be logged (max 255 chars)
+   * _@param \{optional function} onError_ - Callback function if fail
 
 **Examples**
 
@@ -607,14 +607,14 @@ There are two versions: with or without message
 
 1. Without message
 
-   * _@param {optional object} resultData_ - String or object that will be sent as result data. An object will be serialized to JSON (stringify).
-   * _@param {optional function} onError_ - Callback function if fail
+   * _@param \{optional object} resultData_ - String or object that will be sent as result data. An object will be serialized to JSON (stringify).
+   * _@param \{optional function} onError_ - Callback function if fail
 
 1. With message
 
-	 * _@param {optional object or string} resultData_ - String or object that will be sent as result data. An object will be serialized to JSON (stringify).
-	 * _@param {optional string} message_ - Message that should be logged (max 255 chars)
-	 * _@param {optional function} onError_ - Callback function if fail
+	 * _@param \{optional object or string} resultData_ - String or object that will be sent as result data. An object will be serialized to JSON (stringify).
+	 * _@param \{optional string} message_ - Message that should be logged (max 255 chars)
+	 * _@param \{optional function} onError_ - Callback function if fail
 
 **Examples**
 
@@ -647,14 +647,14 @@ There are two versions: with or without message
 
 1. Without message
 
-	 * _@param {optional object} resultData_ - String or object that will be sent as result data. An object will be serialized to JSON (stringify).
-   * _@param {optional function} onError_ - Callback function if fail
+	 * _@param \{optional object} resultData_ - String or object that will be sent as result data. An object will be serialized to JSON (stringify).
+   * _@param \{optional function} onError_ - Callback function if fail
 
 1. With message
 
-	 * _@param {optional object or string} resultData_ - String or object that will be sent as result data. An object will be serialized to JSON (stringify).
-	 * _@param {optional string} message_ - Message that should be logged (max 255 chars)
-	 * _@param {optional function} onError_ - Callback function if fail
+	 * _@param \{optional object or string} resultData_ - String or object that will be sent as result data. An object will be serialized to JSON (stringify).
+	 * _@param \{optional string} message_ - Message that should be logged (max 255 chars)
+	 * _@param \{optional function} onError_ - Callback function if fail
 
 **Examples**
 
@@ -685,8 +685,8 @@ There are two versions: with or without message
 
 Aborts study. All previously submitted result data will be deleted. Afterwards the worker is redirected to the study end page. Data stored in the Batch Session or Group Session are unaffected by this.
 
-* _@param {optional string} message_ - Message that will be stored together with the study results and is accessible via JATOS' GUI result pages. The message can be max 255 characters long.
-* _@param {optional boolean} showEndPage_ - If 'true' an end page is shown - if 'false' it	behaves like `jatos.endStudyAjax`, which means no showing of JATOS' end page
+* _@param \{optional string} message_ - Message that will be stored together with the study results and is accessible via JATOS' GUI result pages. The message can be max 255 characters long.
+* _@param \{optional boolean} showEndPage_ - If 'true' an end page is shown - if 'false' it	behaves like `jatos.endStudyAjax`, which means no showing of JATOS' end page
 
 **Examples**
 
@@ -709,10 +709,10 @@ Aborts study. All previously submitted result data will be deleted. Afterwards t
 
 Aborts study with an Ajax call. All previously submitted result data will be deleted. Data stored in the Batch Session or Group Session are unaffected by this. It offers callbacks, either as parameter or via a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise), to signal success or failure in the ending.
 
-* _@param {optional string} message_ - Message that should be logged
-* _@param {optional function} onSuccess_ - Function to be called in case of successful submit
-* _@param {optional function} onError_ - Function to be called in case of error
-* _@return {Promise}_
+* _@param \{optional string} message_ - Message that should be logged
+* _@param \{optional function} onSuccess_ - Function to be called in case of successful submit
+* _@param \{optional function} onError_ - Function to be called in case of error
+* _@return \{Promise}_
 
 **Examples**
 
@@ -736,15 +736,15 @@ Ends study. Redirects the worker to study's end page afterwards.
 There are two versions: with and without result data
 
 1. With result data
-	  * _@param {optional string or object} resultData_ - Result data to be sent back to the JATOS server
-	  * _@param {optional boolean} successful_ - 'true' if study should finish successfully, 'false' otherwise. Default is true
-	  * _@param {optional string} message_ - Message that will be stored together with the study results and is accessible via JATOS' GUI result pages. The message can be max 255 characters long
-	  * _@param {optional boolean} showEndPage_ - If 'true' an end page is shown - if 'false' it	behaves like `jatos.endStudyAjax`, which means no showing of JATOS' end page
+	  * _@param \{optional string or object} resultData_ - Result data to be sent back to the JATOS server
+	  * _@param \{optional boolean} successful_ - 'true' if study should finish successfully, 'false' otherwise. Default is true
+	  * _@param \{optional string} message_ - Message that will be stored together with the study results and is accessible via JATOS' GUI result pages. The message can be max 255 characters long
+	  * _@param \{optional boolean} showEndPage_ - If 'true' an end page is shown - if 'false' it	behaves like `jatos.endStudyAjax`, which means no showing of JATOS' end page
 
 1. Without result data
-	  * _@param {optional boolean} successful_ - 'true' if study should finish successfully, 'false' otherwise. Default is true
-	  * _@param {optional string} message_ - Message that will be stored together with the study results and is accessible via JATOS' GUI result pages. The message can be max 255 characters long
-	  * _@param {optional boolean} showEndPage_ - If 'true' an end page is shown - if 'false' it	behaves like `jatos.endStudyAjax`, which means no showing of JATOS' end page
+	  * _@param \{optional boolean} successful_ - 'true' if study should finish successfully, 'false' otherwise. Default is true
+	  * _@param \{optional string} message_ - Message that will be stored together with the study results and is accessible via JATOS' GUI result pages. The message can be max 255 characters long
+	  * _@param \{optional boolean} showEndPage_ - If 'true' an end page is shown - if 'false' it	behaves like `jatos.endStudyAjax`, which means no showing of JATOS' end page
 
 **Examples**
 
@@ -787,12 +787,12 @@ Ends study and redirects the given URL. This is useful if you want to let the wo
 
 **Hint**: There is a '**End Redirect URL**'  field in the Study Properties that also specifies the redirect URL. It's easier to use, but not as flexible.
 
-* _@param {string} url_ - URL of the page to be redirected to after the study run was successfully finished
-* _@param {optional boolean} successful_ - 'true' if study should finish successful - 'false' otherwise.
-* _@param {optional string} message_ - Message that will be stored together with the study results and is accessible via JATOS' GUI result pages. The message can be max 255 characters long.
-* _@param {optional function} onSuccess_ - Function to be called in case of successful submit
-* _@param {optional function} onError_ - Function to be called in case of error
-* _@return {Promise}_
+* _@param \{string} url_ - URL of the page to be redirected to after the study run was successfully finished
+* _@param \{optional boolean} successful_ - 'true' if study should finish successful - 'false' otherwise.
+* _@param \{optional string} message_ - Message that will be stored together with the study results and is accessible via JATOS' GUI result pages. The message can be max 255 characters long.
+* _@param \{optional function} onSuccess_ - Function to be called in case of successful submit
+* _@param \{optional function} onError_ - Function to be called in case of error
+* _@return \{Promise}_
 
 **Examples**
 
@@ -826,11 +826,11 @@ Ends study and redirects the given URL. This is useful if you want to let the wo
 
 Ends study with an Ajax call - afterwards the study is not redirected to the JATOS' end page. If the study was run by an MTurk worker the confirmation code will be in the response. It offers callbacks, either as parameter or via a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise), to signal success or failure in the ending.
 
-* _@param {optional boolean} successful_ - 'true' if study should finish successful - 'false' otherwise.
-* _@param {optional string} message_ - Message that will be stored together with the study results and is accessible via JATOS' GUI result pages. The message can be max 255 characters long.
-* _@param {optional function} onSuccess_ - Function to be called in case of successful submit
-* _@param {optional function} onError_ - Function to be called in case of error
-* _@return {Promise}_
+* _@param \{optional boolean} successful_ - 'true' if study should finish successful - 'false' otherwise.
+* _@param \{optional string} message_ - Message that will be stored together with the study results and is accessible via JATOS' GUI result pages. The message can be max 255 characters long.
+* _@param \{optional function} onSuccess_ - Function to be called in case of successful submit
+* _@param \{optional function} onError_ - Function to be called in case of error
+* _@return \{Promise}_
 
 **Examples**
 
@@ -884,10 +884,10 @@ Ends study with an Ajax call - afterwards the study is not redirected to the JAT
 
 Posts result data for the currently running component back to the JATOS server. Already stored result data for this component will be **overwritten**. If you want to append result data use `jatos.appendResultData` instead. Alternatively you can send result data with functions that jump to another component (e.g. `jatos.startComponent`) or end the study (`jatos.endStudy`). It offers callbacks, either as parameter or via a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise), to signal success or failure in the transfer.
 
-* _@param {object} resultData_ - String or object that will be sent as result data. An object will be serialized to JSON.
-* _@param {optional function} onSuccess_ - Function to be called in case of successful submit
-* _@param {optional function} onError_ - Function to be called in case of error
-* _@return {Promise}_
+* _@param \{object} resultData_ - String or object that will be sent as result data. An object will be serialized to JSON.
+* _@param \{optional function} onSuccess_ - Function to be called in case of successful submit
+* _@param \{optional function} onError_ - Function to be called in case of error
+* _@return \{Promise}_
 
 **Examples**
 
@@ -927,10 +927,10 @@ Posts result data for the currently running component back to the JATOS server. 
 
 Appends result data to the already posted result data. Contrary to `jatos.submitResultData` it does not overwrite the result data. Alternatively you can send result data with functions that jump to another component (e.g. `jatos.startComponent`) or end the study (`jatos.endStudy`). It offers callbacks, either as parameter or via a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise), to signal success or failure in the transfer. This function can be used several times during an component run to incrementally save result data.
 
-* _@param {string} resultData_ - String or object that will be sent as result data. An object will be serialized to JSON (stringify).
-* _@param {optional function} onSuccess_ - Function to be called in case of successful submit
-* _@param {optional function} onError_ - Function to be called in case of error
-* _@return {Promise}_
+* _@param \{string} resultData_ - String or object that will be sent as result data. An object will be serialized to JSON (stringify).
+* _@param \{optional function} onSuccess_ - Function to be called in case of successful submit
+* _@param \{optional function} onError_ - Function to be called in case of error
+* _@return \{Promise}_
 
 **Examples**
 
@@ -980,11 +980,11 @@ Appends result data to the already posted result data. Contrary to `jatos.submit
 
 Uploads a file to the JATOS server where they are stored in the server's file system (but not in the database). Similar to result data it can be downloaded in the JATOS UI, in the result pages. The files are stored per component - that means you can use the same filename without overwriting the file if the upload happens from different components. It offers callbacks, either as parameter or via a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise), to signal success or failure in the transfer.
 
-* _@param {Blob, string or object} obj_ - Data to be uploaded as a file. Can be [Blob](https://developer.mozilla.org/en-US/docs/Web/API/Blob), a string, or a object. A Blob	will be uploaded right away. A string is turned into a Blob. An object is	first turned into a JSON string	and	then into a Blob.
-* _@param {string} filename_ - Name of the uploaded file
-* _@param {optional function} onSuccess_ - Function to be called in case of success
-* _@param {optional function} onError_ - Function to be called in case of error
-* _@return {Promise}_
+* _@param \{Blob, string or object} obj_ - Data to be uploaded as a file. Can be [Blob](https://developer.mozilla.org/en-US/docs/Web/API/Blob), a string, or a object. A Blob	will be uploaded right away. A string is turned into a Blob. An object is	first turned into a JSON string	and	then into a Blob.
+* _@param \{string} filename_ - Name of the uploaded file
+* _@param \{optional function} onSuccess_ - Function to be called in case of success
+* _@param \{optional function} onError_ - Function to be called in case of error
+* _@return \{Promise}_
 
 **Examples**
 
@@ -1032,18 +1032,18 @@ Uploads a file to the JATOS server where they are stored in the server's file sy
 
 Downloads a file from the JATOS server. One can only download a file that was previously uploaded with `jatos.uploadResultFile` in the same study run. If the file contains text it returns the content as a string. If the file contains JSON, it returns the JSON already parsed as an object. All other [MIME types](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types) are returned as a Blob. It offers callbacks, either as parameter or via a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise), to signal success or failure in the transfer.
 
-* _@param {string} filename_ - Name of the uploaded file
-* _@param {optional function} onSuccess_ - Function to be called in case of success
-* _@param {optional function} onError_ - Function to be called in case of error
-* _@return {Promise}_
+* _@param \{string} filename_ - Name of the uploaded file
+* _@param \{optional function} onSuccess_ - Function to be called in case of success
+* _@param \{optional function} onError_ - Function to be called in case of error
+* _@return \{Promise}_
 
 Additionally you can specify the component position from where the file was uploaded (in case different components uploaded files with the same filename)
 
-* _@param {number} componentPos_ - Position of the component where the file was uploaded
-* _@param {string} filename_ - Name of the uploaded file
-* _@param {optional function} onSuccess_ - Function to be called in case of success
-* _@param {optional function} onError_ - Function to be called in case of error
-* _@return {Promise}_
+* _@param \{number} componentPos_ - Position of the component where the file was uploaded
+* _@param \{string} filename_ - Name of the uploaded file
+* _@param \{optional function} onSuccess_ - Function to be called in case of success
+* _@param \{optional function} onError_ - Function to be called in case of error
+* _@return \{Promise}_
 
 **Examples**
 
@@ -1118,8 +1118,8 @@ Accessing the Batch Session is done via [JSON Patches (RFC 6902)](https://tools.
 Defines a callback function that is called every time the Batch Session changes on the JATOS server side (that includes updates in the session originating from other workers that run the study in parallel).
 
 The callback function has two parameter:
-* _@param {string} path_ - JSON pointer to the changed field in the Batch Session
-* _@param {string} op_ - JSON patch operation ('add', 'remove', 'clear', ...) that was applied
+* _@param \{string} path_ - JSON pointer to the changed field in the Batch Session
+* _@param \{string} op_ - JSON patch operation ('add', 'remove', 'clear', ...) that was applied
 
 **Examples**
 
@@ -1145,8 +1145,8 @@ The callback function has two parameter:
 
 Convenience function: like `jatos.batchSession.find` but works with a key instead of a JSON Pointer. Therefore it works only on the first level of the session's object tree. It takes a name of a field within the Batch Session and returns the matching value, or `undefined` if the key does not exist. For all other levels of the object tree use `jatos.batchSession.find`. Gets the object from the locally stored copy of the session and does not call the server.
 
-* _@param {string} name_ - name of the field
-* _@return {object}_ - the value that is stored under name
+* _@param \{string} name_ - name of the field
+* _@return \{object}_ - the value that is stored under name
 
 **Examples**
 
@@ -1172,11 +1172,11 @@ Convenience function: like `jatos.batchSession.find` but works with a key instea
 
 A convenience function for `jatos.batchSession.add`. Instead of a JSON Pointer path it accepts a name of the field to be stored (without a slash in front). Therefore it works only on the first level of the Batch Session's object tree. If the name already exists in the Batch Session the value will be overwritten.
 
-* _@param {string} name_ - name of the field
-* _@param {object} value_ - value to be stored
-* _@param {optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
-* _@param {optional callback} onError_ - Function to be called if this patch failed
-* _@return {Promise}_
+* _@param \{string} name_ - name of the field
+* _@param \{object} value_ - value to be stored
+* _@param \{optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
+* _@param \{optional callback} onError_ - Function to be called if this patch failed
+* _@return \{Promise}_
 
 **Examples**
 
@@ -1215,7 +1215,7 @@ A convenience function for `jatos.batchSession.add`. Instead of a JSON Pointer p
 
 Returns the complete Batch Session data. Gets the object from the locally stored copy of the session and does not call the server.
 
-* _@return {object}_ Returns the whole Batch Session object
+* _@return \{object}_ Returns the whole Batch Session object
 
 **Example**
 
@@ -1228,10 +1228,10 @@ var batchSession = jatos.batchSession.getAll();
 
 Replaces the whole session data. If the replacing object is rather large it might be better performance-wise to replace only individual paths. Each session writting involves sending the changes in the session via a JSON Patch to the JATOS server. If the session is large this data transfer can take some time. In this case use other session functions, like 'set', 'add', or 'replace'.
 
-* _@param {object} value_ - value to be stored in the session
-* _@param {optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
-* _@param {optional callback} onError_ - Function to be called if this patch failed
-* _@return {Promise}_
+* _@param \{object} value_ - value to be stored in the session
+* _@param \{optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
+* _@param \{optional callback} onError_ - Function to be called if this patch failed
+* _@return \{Promise}_
 
 **Examples**
 
@@ -1258,9 +1258,9 @@ Replaces the whole session data. If the replacing object is rather large it migh
 
 Clears the whole Batch Session data and sets it to an empty object `{}`.
 
-* _@param {optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
-* _@param {optional callback} onError_ - Function to be called if this patch failed
-* _@return {Promise}_
+* _@param \{optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
+* _@param \{optional callback} onError_ - Function to be called if this patch failed
+* _@return \{Promise}_
 
 **Examples**
 
@@ -1285,8 +1285,8 @@ Clears the whole Batch Session data and sets it to an empty object `{}`.
 
 Gets a field in the Batch Session data. Takes a JSON Pointer and returns the matching value, or `undefined` if the pointer does not correspond to an existing field. Gets the object from the locally stored copy of the session and does not call the server. Contrary to `jatos.batchSession.get` it allows to get values from all levels of the Batch Session's object tree.
 
-* _@param {string} path_ - JSON pointer path
-* _@return {object}_ - the value that is stored in path
+* _@param \{string} path_ - JSON pointer path
+* _@return \{object}_ - the value that is stored in path
 
 **Example**
 
@@ -1305,8 +1305,8 @@ Gets a field in the Batch Session data. Takes a JSON Pointer and returns the mat
 
 Checks in the Batch Session whether a field under the given path exists. Returns true if the field is defined and false otherwise. It's equivalent to `!jatos.batchSession.test(path, undefined)`.
 
-* _@param {string} path_ - JSON pointer path to be checked
-* _@return {boolean}_ - 'true' if the field is defined and 'false' otherwise
+* _@param \{string} path_ - JSON pointer path to be checked
+* _@return \{boolean}_ - 'true' if the field is defined and 'false' otherwise
 
 **Example**
 
@@ -1319,9 +1319,9 @@ jatos.batchSession.defined("/a"); // returns true if the pointer '/a' exists
 
 JSON Patch test operation: Tests that the specified value is set in the document (see [jsonpatch.com](http://jsonpatch.com/)).
 
-* _@param {string} path_ - JSON pointer path to be tested
-* _@param {object} value_ - value to be tested
-* _@return {boolean}_
+* _@param \{string} path_ - JSON pointer path to be tested
+* _@param \{object} value_ - value to be tested
+* _@return \{boolean}_
 
 **Examples**
 
@@ -1350,11 +1350,11 @@ JSON Patch test operation: Tests that the specified value is set in the document
 
 JSON Patch add operation: Adds a value to an object or inserts it into an array. In the case of an array, the value is inserted before the given index. The `-` character can be used instead of an index to insert at the end of an array (see [jsonpatch.com](http://jsonpatch.com/)). If the path already exists in the Batch Session the value will be overwritten. The patch will fail if a key other than the last path element is missing, e.g., when the path is `"/a/b/c"`, if `"a"` and `"b"` do not already exist as keys, the patch will fail.
 
-* _@param {string} path_ - JSON pointer path
-* _@param {object} value_ - value to be stored
-* _@param {optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
-* _@param {optional callback} onError_ - Function to be called if this patch failed
-* _@return {Promise}_
+* _@param \{string} path_ - JSON pointer path
+* _@param \{object} value_ - value to be stored
+* _@param \{optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
+* _@param \{optional callback} onError_ - Function to be called if this patch failed
+* _@return \{Promise}_
 
 **Examples**
 
@@ -1444,10 +1444,10 @@ JSON Patch add operation: Adds a value to an object or inserts it into an array.
 
 JSON Patch remove operation: Removes a value from an object or array (see [jsonpatch.com](http://jsonpatch.com/)).
 
-* _@param {string} path_ - JSON pointer path to the field that should be removed
-* _@param {optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
-* _@param {optional callback} onError_ - Function to be called if this patch failed
-* _@return {Promise}_
+* _@param \{string} path_ - JSON pointer path to the field that should be removed
+* _@param \{optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
+* _@param \{optional callback} onError_ - Function to be called if this patch failed
+* _@return \{Promise}_
 
 **Examples**
 
@@ -1476,11 +1476,11 @@ JSON Patch remove operation: Removes a value from an object or array (see [jsonp
 
 JSON Patch replace operation: Replaces a value. Equivalent to a 'remove' followed by an 'add' (see [jsonpatch.com](http://jsonpatch.com/)).
 
-* _@param {string} path_ - JSON pointer path
-* _@param {object} value_ - value to be replaced with
-* _@param {optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
-* _@param {optional callback} onError_ - Function to be called if this patch failed
-* _@return {Promise}_
+* _@param \{string} path_ - JSON pointer path
+* _@param \{object} value_ - value to be replaced with
+* _@param \{optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
+* _@param \{optional callback} onError_ - Function to be called if this patch failed
+* _@return \{Promise}_
 
 **Examples**
 
@@ -1509,11 +1509,11 @@ JSON Patch replace operation: Replaces a value. Equivalent to a 'remove' followe
 
 JSON Patch copy operation: Copies a value from one location to another within the JSON document. Both from and path are JSON Pointers (see [jsonpatch.com](http://jsonpatch.com/)).
 
-* _@param {string} from_ - JSON pointer path to the origin
-* _@param {string} path_ - JSON pointer path to the target
-* _@param {optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
-* _@param {optional callback} onError_ - Function to be called if this patch failed
-* _@return {Promise}_
+* _@param \{string} from_ - JSON pointer path to the origin
+* _@param \{string} path_ - JSON pointer path to the target
+* _@param \{optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
+* _@param \{optional callback} onError_ - Function to be called if this patch failed
+* _@return \{Promise}_
 
 **Examples**
 
@@ -1542,11 +1542,11 @@ JSON Patch copy operation: Copies a value from one location to another within th
 
 JSON Patch move operation: Moves a value from one location to the other. Both from and path are JSON Pointers. (see [jsonpatch.com](http://jsonpatch.com/)).
 
-* _@param {string} from_ - JSON pointer path to the origin
-* _@param {string} path_ - JSON pointer path to the target
-* _@param {optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
-* _@param {optional callback} onError_ - Function to be called if this patch failed
-* _@return {Promise}_
+* _@param \{string} from_ - JSON pointer path to the origin
+* _@param \{string} path_ - JSON pointer path to the target
+* _@param \{optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
+* _@param \{optional callback} onError_ - Function to be called if this patch failed
+* _@return \{Promise}_
 
 **Examples**
 
@@ -1609,7 +1609,7 @@ List of member IDs of the currently open group channels
 
 Tries to join a group and if it succeeds opens the group channel (which is mostly a WebSocket). Only if the group channel is open one can exchange data with other group members. As the only parameter this function takes an object that consists of several optional callback functions that will be called by _jatos.js_ when certain group events occur. It returns a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise), to signal success or failure in joining.
 
-* _@param {object} callbacks_ - Defining callback functions for group events. All callbacks are optional. These callbacks functions are:
+* _@param \{object} callbacks_ - Defining callback functions for group events. All callbacks are optional. These callbacks functions are:
   * `onOpen`: Is called when the group channel is successfully opened
   * `onClose`: Is be called when the group channel is closed
   * `onError`: Is called if an error during opening of the group channel's WebSocket occurs or if an error is received via the group channel (e.g. the Group Session data couldn't be updated). If this function is not defined _jatos.js_ will try to call the global `onJatosError` function.
@@ -1620,7 +1620,7 @@ Tries to join a group and if it succeeds opens the group channel (which is mostl
   * `onMemberClose(memberId)`: Is called when another member (not the worker running this study) closed his group channel. It gets the group member ID as a parameter.
   * `onGroupSession(path, op)`: Is called every time the Group Session changes on the JATOS server side. It gets two parameters: 1) JSON pointer path to the changed field in the Group Session as a parameter, and 2) JSON patch operation.
   * `onUpdate()`: Combines several other callbacks. It's called if one of the following is called: `onMemberJoin`, `onMemberOpen`, `onMemberLeave`, `onMemberClose`, or `onGroupSession`.
-* _@return {Promise}_
+* _@return \{Promise}_
 
 **Examples**
 
@@ -1666,7 +1666,7 @@ Sends a message to all group members with an open group channel. Use `jatos.send
 
 Between group members data can be exchanged in fundamentally two different ways: sendGroupMsg/sendGroupMsgTo or the [Group Session](#functions-to-access-the-group-session). The main difference is that the Group Session is stored in JATOS database on the server side while with sendGroupMsg/sendGroupMsgTo the data are only relayed on the server side but is never stored. E.g. if the worker reloads the page all prior messages sent by sendGroupMsg/sendGroupMsgTo will be lost - on the other side, everything stored in the Group Session will be restored. But this storage of the Group Session in JATOS comes at the cost of being (slightly) slower. Which option to choose depends mostly on your study design. If you expect your workers to have an unreliable Internet connection or to reload the page then you should use the Group Session. If you just want to 'stream' current data to other members the use sendGroupMsg/sendGroupMsgTo.
 
-* _@param {object} msg_ - Any JavaScript object
+* _@param \{object} msg_ - Any JavaScript object
 
 **Example**
 
@@ -1683,8 +1683,8 @@ Between group members data can be exchanged in fundamentally two different ways:
 
 Like `jatos.sendGroupMsg` but sends a message to a particular group member specified by the group member ID. You can find a list of all IDs of group members with an open channel `jatos.groupChannels`. Alternativally you get member IDs via the `onMemberOpen` callback function.
 
-* _@param {string} recipient_ - Recipient's group member ID
-* _@param {object} msg_ - Any JavaScript object
+* _@param \{string} recipient_ - Recipient's group member ID
+* _@param \{object} msg_ - Any JavaScript object
 
 **Examples**
 
@@ -1718,9 +1718,9 @@ Like `jatos.sendGroupMsg` but sends a message to a particular group member speci
 
 Leaves the group it has previously joined. It offers callbacks, either as parameter or via a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise), to signal success or failure in the leaving.
 
-* _@param {optional function} onSuccess_ - Function to be called after the group is left
-* _@param {optional function} onError_ - Function to be called in case of error
-* _@return {Promise}_
+* _@param \{optional function} onSuccess_ - Function to be called after the group is left
+* _@param \{optional function} onError_ - Function to be called in case of error
+* _@return \{Promise}_
 
 **Example**
 
@@ -1733,9 +1733,9 @@ jatos.leaveGroup();
 
 Asks the JATOS server to reassign this study run to a different group. JATOS can only reassign if there is another group availible. It offers callbacks, either as parameter or via a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise), to signal success or failure in the reassigning.
 
-* _@param {optional function} onSuccess_ - Function to be called if the reassignment was successful
-* _@param {optional function} onFail_ - Function to be called if the reassignment was unsuccessful
-* _@return {Promise}_
+* _@param \{optional function} onSuccess_ - Function to be called if the reassignment was successful
+* _@param \{optional function} onFail_ - Function to be called if the reassignment was unsuccessful
+* _@return \{Promise}_
 
 **Example**
 
@@ -1750,9 +1750,9 @@ jatos.reassignGroup()
 
 Ask the JATOS server to fix this group. A fixed group is not allowed to take on more members although members are still allowed to leave. It offers callbacks, either as parameter or via a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise), to signal success or failure in the fixing.
 
-* _@param {optional function} onSuccess_ - Function to be called if the fixing was successful
-* _@param {optional function} onFail_ - Function to be called if the fixing was unsuccessful
-* _@return {Promise}_
+* _@param \{optional function} onSuccess_ - Function to be called if the fixing was successful
+* _@param \{optional function} onFail_ - Function to be called if the fixing was unsuccessful
+* _@return \{Promise}_
 
 **Example**
 
@@ -1832,9 +1832,9 @@ if(jatos.isGroupOpen()) {
 
 ## Functions to access the Group Session
 
-The Group Session is one of three way to communicate between members of a group. The others are direct messaging (with [jatos.sendGroupMsgTo](#jatossendgroupmsgtorecipient-msg)) and broadcast messaging ([jatos.sendGroupMsg](#jatossendgroupmsgmsg)) (or: [more general information about the different session types](/Session-Data-Three-Types.html)).
+The Group Session is one of three way to communicate between members of a group. The others are direct messaging (with [jatos.sendGroupMsgTo](#jatossendgroupmsgto)) and broadcast messaging ([jatos.sendGroupMsg](#jatossendgroupmsg)) (or: [more general information about the different session types](/Session-Data-Three-Types.html)).
 
-In difference to the [Batch Session](#functions-to-access-the-batch-session) the Group Session doesn't work from the start of a component. To use the Group Session you have to join a group ([with jatos.joinGroup](#jatosjoingroupcallbacks)). There you can also define a `onGroupSession` callback that gets called each time the Group Session changes regardless of the origin of the change.
+In difference to the [Batch Session](#batch-session-functions) the Group Session doesn't work from the start of a component. To use the Group Session you have to join a group ([with jatos.joinGroup](#jatosjoingroup)). There you can also define a `onGroupSession` callback that gets called each time the Group Session changes regardless of the origin of the change.
 
 The Group Session is stored in JATOS' database on the server side. That means that all changes in the Group Session have to be synchronized between the client and the server. This is done via the group channel. Therefore all writing functions (`add`, `remove`, `clear`, `replace`, `copy`, `move`, `set`, `setAll`) can be paired with callback functions that will signal  success or failure in the client-server sync. These callback functions can be either passed as parameters to `jatos.groupSession.[function_name]` or via a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise).
 
@@ -1848,8 +1848,8 @@ Accessing the Group Session is done via [JSON Patches (RFC 6902)](https://tools.
 
 Convenience function: like `jatos.groupSession.find` but works with a key instead of a JSON Pointer (without the slash in front of the key name). Therefore it works only on the first level of the session's object tree. It takes a name of an field within the Group Session and returns the matching value, or `undefined` if the key does not exist. For all other levels of the object tree use jatos.groupSession.find. Gets the object from the locally stored copy of the session and does not call the server.
 
-* _@param {string} name_ - name of the field
-* _@return {object}_ - the value that is stored under name
+* _@param \{string} name_ - name of the field
+* _@return \{object}_ - the value that is stored under name
 
 **Examples**
 
@@ -1879,11 +1879,11 @@ Convenience function: like `jatos.groupSession.find` but works with a key instea
 
 A convenience function for `jatos.groupSession.add`. Instead of a JSON Pointer path it accepts a name of the field to be stored (without the slash in front). Therefore it works only on the first level of the Group Session's object tree. If the name already exists in the Group Session the value will be overwritten.
 
-* _@param {string} name_ - name of the field
-* _@param {object} value_ - value to be stored
-* _@param {optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
-* _@param {optional callback} onError_ - Function to be called if this patch failed
-* _@return {Promise}_
+* _@param \{string} name_ - name of the field
+* _@param \{object} value_ - value to be stored
+* _@param \{optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
+* _@param \{optional callback} onError_ - Function to be called if this patch failed
+* _@return \{Promise}_
 
 **Examples**
 
@@ -1921,7 +1921,7 @@ A convenience function for `jatos.groupSession.add`. Instead of a JSON Pointer p
 
 Returns the complete Group Session data (might be bad performance-wise). Gets the object from the locally stored copy of the session and does not call the server.
 
-* _@return {object}_ Returns the whole Group Session object
+* _@return \{object}_ Returns the whole Group Session object
 
 **Example**
 
@@ -1934,10 +1934,10 @@ var groupSession = jatos.groupSession.getAll();
 
 Replaces the whole session data. If the replacing object is rather large it might be better performance-wise to replace only individual paths. Each session writting involves sending the changes in the session via a JSON Patch to the JATOS server. If the session is large this data transfer can take some time. In this case use other session functions, like 'set', 'add', or 'replace'.
 
-* _@param {object} value_ - value to be stored in the session
-* _@param {optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
-* _@param {optional callback} onError_ - Function to be called if this patch failed
-* _@return {Promise}_
+* _@param \{object} value_ - value to be stored in the session
+* _@param \{optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
+* _@param \{optional callback} onError_ - Function to be called if this patch failed
+* _@return \{Promise}_
 
 **Examples**
 
@@ -1964,9 +1964,9 @@ Replaces the whole session data. If the replacing object is rather large it migh
 
 Clears the whole Group Session data and sets it to an empty object `{}`.
 
-* _@param {optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
-* _@param {optional callback} onError_ - Function to be called if this patch failed
-* _@return {Promise}_
+* _@param \{optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
+* _@param \{optional callback} onError_ - Function to be called if this patch failed
+* _@return \{Promise}_
 
 **Examples**
 
@@ -1991,8 +1991,8 @@ Clears the whole Group Session data and sets it to an empty object `{}`.
 
 Gets a field in the Group Session data. Takes a JSON Pointer and returns the matching value, or `undefined` if the pointer does not correspond to an existing field. Gets the object from the locally stored copy of the session and does not call the server. Contrary to `jatos.groupSession.get` it allows to get values from all levels of the Group Session's object tree.
 
-* _@param {string} path_ - JSON pointer path
-* _@return {object}_ - the value that is stored in path
+* _@param \{string} path_ - JSON pointer path
+* _@return \{object}_ - the value that is stored in path
 
 **Example**
 
@@ -2011,8 +2011,8 @@ the first line returns "foo" and the second 999.
 
 Checks in the Group Session whether a field under the given path exists. Returns true if the field is defined and false otherwise. It's equivalent to `!jatos.groupSession.test(path, undefined)`.
 
-* _@param {string} path_ - JSON pointer path to be checked
-* _@return {boolean}_
+* _@param \{string} path_ - JSON pointer path to be checked
+* _@return \{boolean}_
 
 **Example**
 
@@ -2025,9 +2025,9 @@ jatos.groupSession.defined("/a"); // returns true if the pointer '/a' exists
 
 JSON Patch test operation: Tests that the specified value is set in the document (see [jsonpatch.com](http://jsonpatch.com/)).
 
-* _@param {string} path_ - JSON pointer path to be tested
-* _@param {object} value_ - value to be tested
-* _@return {boolean}_
+* _@param \{string} path_ - JSON pointer path to be tested
+* _@param \{object} value_ - value to be tested
+* _@return \{boolean}_
 
 **Examples**
 
@@ -2058,11 +2058,11 @@ the first line returns true, second false and third true.
 
 JSON Patch add operation: Adds a value to an object or inserts it into an array. In the case of an array, the value is inserted before the given index. The `-` character can be used instead of an index to insert at the end of an array (see [jsonpatch.com](http://jsonpatch.com/)). If the path already exists in the Group Session the value will be overwritten. The patch will fail if a key other than the last path element is missing, e.g., when the path is `"/a/b/c"`, if `"a"` and `"b"` do not already exist as keys, the patch will fail.
 
-* _@param {string} path_ - JSON pointer path
-* _@param {object} value_ - value to be stored
-* _@param {optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
-* _@param {optional callback} onError_ - Function to be called if this patch failed
-* _@return {Promise}_
+* _@param \{string} path_ - JSON pointer path
+* _@param \{object} value_ - value to be stored
+* _@param \{optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
+* _@param \{optional callback} onError_ - Function to be called if this patch failed
+* _@return \{Promise}_
 
 **Examples**
 
@@ -2165,10 +2165,10 @@ JSON Patch add operation: Adds a value to an object or inserts it into an array.
 
 JSON Patch remove operation: Removes a value from an object or array (see [jsonpatch.com](http://jsonpatch.com/)).
 
-* _@param {string} path_ - JSON pointer path to the field that should be removed
-* _@param {optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
-* _@param {optional callback} onError_ - Function to be called if this patch failed
-* _@return {Promise}_
+* _@param \{string} path_ - JSON pointer path to the field that should be removed
+* _@param \{optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
+* _@param \{optional callback} onError_ - Function to be called if this patch failed
+* _@return \{Promise}_
 
 **Examples**
 
@@ -2197,11 +2197,11 @@ JSON Patch remove operation: Removes a value from an object or array (see [jsonp
 
 JSON Patch replace operation: Replaces a value. Equivalent to a “remove” followed by an “add” (see [jsonpatch.com](http://jsonpatch.com/)).
 
-* _@param {string} path_ - JSON pointer path
-* _@param {object} value_ - value to be replaced with
-* _@param {optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
-* _@param {optional callback} onError_ - Function to be called if this patch failed
-* _@return {Promise}_
+* _@param \{string} path_ - JSON pointer path
+* _@param \{object} value_ - value to be replaced with
+* _@param \{optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
+* _@param \{optional callback} onError_ - Function to be called if this patch failed
+* _@return \{Promise}_
 
 **Examples**
 
@@ -2230,11 +2230,11 @@ JSON Patch replace operation: Replaces a value. Equivalent to a “remove” fol
 
 JSON Patch copy operation: Copies a value from one location to another within the JSON document. Both from and path are JSON Pointers (see [jsonpatch.com](http://jsonpatch.com/)).
 
-* _@param {string} from_ - JSON pointer path to the origin
-* _@param {string} path_ - JSON pointer path to the target
-* _@param {optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
-* _@param {optional callback} onError_ - Function to be called if this patch failed
-* _@return {Promise}_
+* _@param \{string} from_ - JSON pointer path to the origin
+* _@param \{string} path_ - JSON pointer path to the target
+* _@param \{optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
+* _@param \{optional callback} onError_ - Function to be called if this patch failed
+* _@return \{Promise}_
 
 **Examples**
 
@@ -2263,11 +2263,11 @@ JSON Patch copy operation: Copies a value from one location to another within th
 
 JSON Patch move operation: Moves a value from one location to the other. Both from and path are JSON Pointers. (see [jsonpatch.com](http://jsonpatch.com/)).
 
-* _@param {string} from_ - JSON pointer path to the origin
-* _@param {string} path_ - JSON pointer path to the target
-* _@param {optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
-* _@param {optional callback} onError_ - Function to be called if this patch failed
-* _@return {Promise}_
+* _@param \{string} from_ - JSON pointer path to the origin
+* _@param \{string} path_ - JSON pointer path to the target
+* _@param \{optional callback} onSuccess_ - Function to be called if this patch was successfully applied on the server and the client side
+* _@param \{optional callback} onError_ - Function to be called if this patch failed
+* _@return \{Promise}_
 
 **Examples**
 

@@ -139,4 +139,4 @@ Instead of clicking the Run button directly, click the dropdown arrow (▼) imme
 
 ## Group Studies
 
-JATOS supports group studies, enabling multiple participants to work together on the same experiment and exchange data in real-time. It's best to start by exploring [examples](Example-Group-Studies.html) to get an idea of how they work. Then, you can proceed to learn how to write them: [Write Group Studies I - Setup](Write-Group-Studies-I-Setup.html) and [Write Group Studies II - JavaScript and Messaging](Write-Group-Studies-II-JavaScript-and-Messaging.html).
+JATOS supports group studies, enabling multiple participants to work together on the same experiment and exchange data in real-time. It's best to start by exploring [examples](../Group_studies/Example-Group-Studies.md) to get an idea of how they work. Then, you can proceed to learn how to write them: [Write Group Studies I - Setup](Write-Group-Studies-I-Setup.html) and [Write Group Studies II - JavaScript and Messaging](Write-Group-Studies-II-JavaScript-and-Messaging.html).

@@ -23,4 +23,4 @@ If you want to upload audio, video, images or any other data that is not in text
 
 And if you want to, in a later component, access the uploaded files again you can download them with [`jatos.downloadResultFile`](jatos.js-Reference.html#jatosdownloadresultfile).
 
-For more real-world examples have a look at the ['Drawing' and the 'Video Recording' examples](Example-Studies.html).
+For more real-world examples have a look at the ['Drawing' and the 'Video Recording' examples](/Example-Studies).

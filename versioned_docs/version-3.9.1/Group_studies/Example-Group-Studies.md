@@ -4,7 +4,7 @@ slug: /Example-Group-Studies
 sidebar_position: 1
 ---
 
-In group studies, workers who are part of the same group can communicate with each other. JATOS supports various types of groups. For example, a group can have a fixed set of workers, as seen in the [Prisoner's Dilemma](Example-Studies) where exactly two workers play together. On the other end of the spectrum is the [Snake game](Example-Studies), which utilizes an open, multi-worker approach.
+In group studies, workers who are part of the same group can communicate with each other. JATOS supports various types of groups. For example, a group can have a fixed set of workers, as seen in the [Prisoner's Dilemma](/Example-Studies) where exactly two workers play together. On the other end of the spectrum is the [Snake game](/Example-Studies), which utilizes an open, multi-worker approach.
 
 ### How to Simulate Multiple Workers in a Group Study
 
@@ -14,7 +14,7 @@ JATOS allows for [multiple study runs](Tips-and-Tricks.html#run-studies-simultan
 
 As an example, let's walk through the Snake Game group study in detail:
 
-1.  Download and import the [Snake game](Example-Studies).
+1.  Download and import the [Snake game](/Example-Studies).
 2.  Open the [Study Links](Run-your-Study-with-Study-Links.html) page for the Snake Game study.
 3.  **Get a study link to start the first Snake game:**
       * Click on the **Study Links** button in the "Personal Multiple" row (other study link types can also work).
