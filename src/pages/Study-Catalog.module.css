@@ -95,6 +95,7 @@
 .metadata {
   flex: none;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 0.35rem;
   margin: auto 0 0;
   font-size: 0.85rem;
