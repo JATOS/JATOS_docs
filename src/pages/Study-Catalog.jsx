@@ -72,6 +72,31 @@ function StudyThumbnail({study}) {
   );
 }
 
+function StudyActions({distribution}) {
+  const [status, setStatus] = useState('');
+  if (distribution.type === 'archive') {
+    return <a className="button button--primary" href={distribution.url}>Download</a>;
+  }
+
+  async function copyUrl() {
+    try {
+      await navigator.clipboard.writeText(distribution.url);
+      setStatus('Git URL copied.');
+    } catch {
+      setStatus('Copy the repository link above manually.');
+    }
+  }
+
+  return (
+    <>
+      <button type="button" className="button button--primary" onClick={copyUrl}>
+        Copy Git URL
+      </button>
+      <small role="status">{status}</small>
+    </>
+  );
+}
+
 function CatalogLink({url}) {
   return (
     <a className={styles.catalogLink} href={url} title={url}>
@@ -107,7 +132,9 @@ export default function StudyCatalog() {
         return response.json();
       })
       .then(feed => {
-        if (feed.schemaVersion !== 1 || !Array.isArray(feed.studies)) {
+        if (feed.schemaVersion !== 2 || !Array.isArray(feed.studies) ||
+          !feed.studies.every(({distribution}) =>
+            ['archive', 'git'].includes(distribution?.type) && distribution.url?.startsWith('https://'))) {
           throw new Error('Unsupported catalog feed');
         }
         setStudies(feed.studies);
@@ -143,7 +170,7 @@ export default function StudyCatalog() {
   }
 
   return (
-    <Layout title="Study Catalog" description="Find and download reusable JATOS studies.">
+    <Layout title="Study Catalog" description="Find reusable JATOS studies to download or clone from Git.">
       <main className="container margin-vert--lg">
         <h1>Study Catalog</h1>
         <p>
@@ -209,7 +236,8 @@ export default function StudyCatalog() {
                 )}
               </div>
               {(study.authors?.length > 0 || study.license || study.studyVersion || study.minJatosVersion ||
-                study.sourceUrl || study.publicationUrl || study.archiveUrl || study.recordUrl) && (
+                study.testedWithJatosVersion || study.distribution.type === 'git' ||
+                study.sourceUrl || study.publicationUrl || study.archiveUrl) && (
                 <dl className={`card__body ${styles.metadata}`}>
                   {study.authors?.length > 0 && <div>
                     <dt>{study.authors.length === 1 ? 'Author' : 'Authors'}</dt>
@@ -226,6 +254,17 @@ export default function StudyCatalog() {
                   {study.minJatosVersion && <div>
                     <dt>Minimum JATOS version</dt><dd>{study.minJatosVersion}</dd>
                   </div>}
+                  {study.testedWithJatosVersion && <div>
+                    <dt>Tested with JATOS</dt><dd>{study.testedWithJatosVersion}</dd>
+                  </div>}
+                  {study.distribution.type === 'git' && <>
+                    <div>
+                      <dt>Git repository</dt><dd><CatalogLink url={study.distribution.url} /></dd>
+                    </div>
+                    <div>
+                      <dt>Branch or tag</dt><dd>{study.distribution.ref || 'Default branch'}</dd>
+                    </div>
+                  </>}
                   {study.sourceUrl && <div>
                     <dt>Source</dt><dd><CatalogLink url={study.sourceUrl} /></dd>
                   </div>}
@@ -235,13 +274,10 @@ export default function StudyCatalog() {
                   {study.archiveUrl && <div>
                     <dt>Archive</dt><dd><CatalogLink url={study.archiveUrl} /></dd>
                   </div>}
-                  {study.recordUrl && !study.publicationUrl && !study.archiveUrl && <div>
-                    <dt>Publication or archive</dt><dd><CatalogLink url={study.recordUrl} /></dd>
-                  </div>}
                 </dl>
               )}
               <div className={`card__footer ${styles.actions}`}>
-                <a className="button button--primary" href={study.downloadUrl}>Download</a>
+                <StudyActions key={study.distribution.url} distribution={study.distribution} />
               </div>
             </article>
           ))}

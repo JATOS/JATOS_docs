@@ -206,6 +206,11 @@
   accent-color: var(--ifm-color-primary);
 }
 
+.actions small:not(:empty) {
+  display: block;
+  margin-top: 0.4rem;
+}
+
 .actions {
   text-align: center;
 }
