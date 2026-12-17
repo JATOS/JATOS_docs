@@ -14,6 +14,8 @@ Please [cite us](http://journals.plos.org/plosone/article?id=10.1371/journal.pon
 Şahin, G. (2027) The association between egalitarian gender perception and stereotype-consistent false memories: an individual differences approach. *Cogn Process*. [DOI](https://doi.org/10.1007/s10339-026-01411-y)
 
 ### 2026
+Laserna, J., Galan, D., Matia, F., & Al-Hadithi, B. M. (2026). Perceived Social Communicative Intent Across Three Heterogeneous Robot Platforms: An Exploratory Video Study. *Electronics*. [DOI](https://doi.org/10.3390/electronics15245875)
+
 Ravestein, D., van der Mijn, R., Hendrikse, L.F., Bottenheft, C., Wilschut, T.J., van Erp, J.B.F., Pennings, H.J.M. (2026) Comparing individually calibrated intensities of transcutaneous cervical vagus nerve stimulation (tcVNS) across learning and attention tasks: an exploratory crossover study. *Front. Neurosci*. [DOI](https://doi-org/10.3389/fnins.2026.1974327)
 
 Stark, K., Abdel Rahman, R. (2026) Lying and truth-telling in social interaction: Basic mechanisms. *Cognition*. [DOI](https://doi.org/10.1016/j.cognition.2026.106690)
