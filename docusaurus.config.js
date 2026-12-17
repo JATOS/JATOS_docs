@@ -16,8 +16,11 @@ const config = {
   organizationName: 'JATOS', // Usually your GitHub org/user name.
   projectName: 'JATOS_docs', // Usually your repo name.
   trailingSlash: false,
+
   customFields: {
-    studyCatalogFeedUrl: 'https://jatos.github.io/study-catalog/studies.json',
+    studyCatalogFeedUrl: process.env.NODE_ENV === 'production'
+      ? 'https://jatos.github.io/study-catalog/studies.json'
+      : null,
   },
 
   presets: [
