@@ -170,13 +170,55 @@ export default function StudyCatalog() {
   }
 
   return (
-    <Layout title="Study Catalog" description="Find reusable JATOS studies to download or clone from Git.">
+    <Layout title="Study Catalog" description="Import a study into JATOS or share your own through JATOS or GitHub.">
       <main className="container margin-vert--lg">
         <h1>Study Catalog</h1>
         <p>
+          Find studies to reuse or share your own with other researchers. Publishing here lists your study for
+          others to import. To invite participants, use <strong>Study Links</strong> on your JATOS server.
+        </p>
+        <details className={styles.guide}>
+          <summary>How to import a study in JATOS 4.0 or later</summary>
+          <ol>
+            <li>On the JATOS home page, select <strong>Browse Study Catalog</strong>. You can also open
+              the <strong>+</strong> menu in the study sidebar and select <strong>Import from Study Catalog</strong>.</li>
+            <li>Find a study and open <strong>Details</strong>. Check the source, license and JATOS version
+              requirements. Only import studies you trust.</li>
+            <li>Select <strong>Import as clone</strong>. Your JATOS server downloads the study archive or
+              the selected Git revision and creates an independent copy.</li>
+          </ol>
+          <p>
+            You can edit the copy without affecting the original. Even when the source is a Git repository,
+            the clone has no Git connection and receives no automatic updates.
+          </p>
+        </details>
+        <details className={styles.guide}>
+          <summary>How to publish a study from JATOS 4.0 or later</summary>
+          <ol>
+            <li>Open a study you own and choose <strong>More → Publish in Study Catalog</strong>.</li>
+            <li>Choose how others will import your study. Provide one public HTTPS URL.
+              <ul>
+                <li><strong>Git repository</strong> — Push the study files, including a <code>.jas</code> file
+                  at the repository root. Enter the repository URL and preferably a release tag.</li>
+                <li><strong>Study archive</strong> — Select <strong>Download study archive</strong>, upload
+                  the file to a service such as Zenodo or OSF, and enter the direct download URL.</li>
+              </ul>
+            </li>
+            <li>Review the listing, including the authors, description and license. Confirm you have permission
+              to share the study and have removed participant data, credentials and other sensitive information.</li>
+            <li>Select <strong>Continue to github.com</strong>. JATOS sends the listing details to GitHub
+              to prefill the issue form. It does not upload files or submit the issue.</li>
+          </ol>
+        </details>
+        <p className="margin-top--md">
+          <strong>You can also publish without JATOS.</strong> Select <strong>Publish via GitHub</strong> below
+          to fill out the issue form directly. Include a public Git repository URL or a direct link to a study archive.
+          With either method, review and submit the public issue on GitHub. A catalog maintainer reviews it before publication.
+        </p>
+        <p>
           <a className="button button--primary margin-right--md margin-bottom--sm"
             href="https://github.com/JATOS/study-catalog/issues/new?template=submit-study.yml">
-            Publish a study
+            Publish via GitHub
           </a>
           <a className="button button--secondary margin-bottom--sm"
             href="https://github.com/JATOS/study-catalog/issues/new?template=change-study.yml">
