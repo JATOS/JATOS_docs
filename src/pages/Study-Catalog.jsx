@@ -175,7 +175,7 @@ export default function StudyCatalog() {
         <h1>Study Catalog</h1>
         <p>
           Find studies to reuse or share your own with other researchers. Publishing here lists your study for
-          others to import. To invite participants, use <strong>Study Links</strong> on your JATOS server.
+          others to import.
         </p>
         <details className={styles.guide}>
           <summary>How to import a study in JATOS 4.0 or later</summary>
