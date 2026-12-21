@@ -116,6 +116,12 @@
   content: ":";
 }
 
+.testedVersions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+
 .metadata dd {
   min-width: 0;
   margin: 0;

@@ -49,7 +49,7 @@ function StudyThumbnail({study}) {
   if (screenshot && screenshot.url !== failedUrl) {
     return (
       <img className={styles.thumbnail} loading="lazy"
-        src={screenshot.url} alt={screenshot.alt}
+        src={screenshot.url} alt={study.title}
         onError={() => setFailedUrl(screenshot.url)} />
     );
   }
@@ -236,7 +236,7 @@ export default function StudyCatalog() {
                 )}
               </div>
               {(study.authors?.length > 0 || study.license || study.studyVersion || study.minJatosVersion ||
-                study.testedWithJatosVersion || study.distribution.type === 'git' ||
+                study.testedWithJatosVersions?.length > 0 || study.distribution.type === 'git' ||
                 study.sourceUrl || study.publicationUrl || study.archiveUrl) && (
                 <dl className={`card__body ${styles.metadata}`}>
                   {study.authors?.length > 0 && <div>
@@ -254,8 +254,12 @@ export default function StudyCatalog() {
                   {study.minJatosVersion && <div>
                     <dt>Minimum JATOS version</dt><dd>{study.minJatosVersion}</dd>
                   </div>}
-                  {study.testedWithJatosVersion && <div>
-                    <dt>Tested with JATOS</dt><dd>{study.testedWithJatosVersion}</dd>
+                  {study.testedWithJatosVersions?.length > 0 && <div>
+                    <dt>Tested with JATOS</dt>
+                    <dd className={styles.testedVersions}>
+                      {study.testedWithJatosVersions.map(version =>
+                        <span className="badge badge--secondary" key={version}>{version}</span>)}
+                    </dd>
                   </div>}
                   {study.distribution.type === 'git' && <>
                     <div>
