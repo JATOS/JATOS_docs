@@ -13,8 +13,7 @@
       ],
       "description": "This addictive game is created by Gabriele Cirulli.",
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_2048Game.png",
-        "alt": "2048 Game screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_2048Game.png"
       },
       "authors": [
         {
@@ -44,8 +43,7 @@
         "AI Proxy"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/ai_proxy_example.png",
-        "alt": "AI Proxy Example screenshot"
+        "url": "https://www.jatos.org/img/example-studies/ai_proxy_example.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/c45ec0f5-9291-49fc-8a6a-56e0fd2a92a0",
       "license": {
@@ -66,8 +64,7 @@
       ],
       "description": "Following Pinheiro-Chagas, P., Dotan, D., Piazza, M., & Dehaene, S. (2017). Finger tracking reveals the covert stages of mental arithmetic. Open Mind: Discoveries in Cognitive Science, 1(1), 30–41. doi:10.1162/opmia00003",
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_arithmetics.png",
-        "alt": "Mouse Tracking with Arithmetics screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_arithmetics.png"
       },
       "publicationUrl": "https://doi.org/10.1162/opmia00003",
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/arithmetics_touch_mouse_tracking",
@@ -94,8 +91,7 @@
         "Result files"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/audio-recording-example.png",
-        "alt": "Audio Recording screenshot"
+        "url": "https://www.jatos.org/img/example-studies/audio-recording-example.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/audio-recording-example",
       "license": {
@@ -119,8 +115,7 @@
         "Batch Session"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_chat.png",
-        "alt": "Batch Chat screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_chat.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/batch_chat",
       "license": {
@@ -141,8 +136,7 @@
       ],
       "description": "Using Gabor patches to demonstrate binocular rivalry with a Google Cardboard",
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_binocular_rivalry.png",
-        "alt": "Binocular Rivalry screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_binocular_rivalry.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/binocular-rivalry",
       "license": {
@@ -163,8 +157,7 @@
         "example"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_bistable.png",
-        "alt": "Bistable Perception screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_bistable.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/bistablePerception",
       "license": {
@@ -187,8 +180,7 @@
       ],
       "description": "Gets information about the participants browser, computer and location",
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_browser_worker_info.png",
-        "alt": "Browser Information and Worker Tracking screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_browser_worker_info.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/browser_info_and_worker_tracking",
       "license": {
@@ -209,8 +201,7 @@
         "example"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_change_blindness.png",
-        "alt": "Change Blindness screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_change_blindness.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/changeBlindness",
       "license": {
@@ -236,8 +227,7 @@
         "jsPsych"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_clock_drawing.png",
-        "alt": "Clock Drawing screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_clock_drawing.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/clock_drawing",
       "license": {
@@ -261,8 +251,7 @@
         "Preview links"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_preview_showcase.png",
-        "alt": "Introduction and Consent with Preview Feature screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_preview_showcase.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/preview_showcase",
       "license": {
@@ -283,8 +272,7 @@
       ],
       "description": "Simple example of a consent form with text and buttons ‘I agree’ and ‘Cancel’.",
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_consent_form.png",
-        "alt": "Simple Consent Form screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_consent_form.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/consent_form",
       "license": {
@@ -309,8 +297,7 @@
         "Highcharts"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_dataDisplay_scatter.png",
-        "alt": "Plot Data screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_dataDisplay_scatter.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/DataHistogram_example",
       "license": {
@@ -334,8 +321,7 @@
         "PsyToolkit"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_deary_liewald_with_psytoolkit.png",
-        "alt": "Deary-Liewald task with PsyToolkit screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_deary_liewald_with_psytoolkit.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/deary_liewald_with_psytoolkit",
       "license": {
@@ -355,8 +341,7 @@
         "example"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_dots_metacognition.png",
-        "alt": "Dot Densitity Metacognition screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_dots_metacognition.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/dot-density-metacognition",
       "license": {
@@ -379,8 +364,7 @@
       ],
       "description": "Simple drawing app that lets you upload the image to JATOS.",
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_drawing-upload.png",
-        "alt": "Drawing screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_drawing-upload.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/drawing",
       "license": {
@@ -407,8 +391,7 @@
         "Batch session"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/GroupBatchTest.png",
-        "alt": "Group & Batch Test screenshot"
+        "url": "https://www.jatos.org/img/example-studies/GroupBatchTest.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/group_and_batch_test",
       "license": {
@@ -433,8 +416,7 @@
         "Group Broadcast Message"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_chat.png",
-        "alt": "Group Chat screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_chat.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/group_chat",
       "license": {
@@ -477,8 +459,7 @@
         "WebGL"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_hexgl.png",
-        "alt": "HexGL Game screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_hexgl.png"
       },
       "authors": [
         {
@@ -507,8 +488,7 @@
         "Google Slides"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_intro_slides.png",
-        "alt": "Instructions with Google Slides screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_intro_slides.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/intro_with_slides",
       "license": {
@@ -532,8 +512,7 @@
         "phaser.io"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_spaceInvaders.png",
-        "alt": "Invaders Game screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_spaceInvaders.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/invaders_game",
       "minJatosVersion": "3.5.1"
@@ -553,8 +532,7 @@
         "jsPsych 7"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_gonogo.png",
-        "alt": "Simple Reaction Time Task screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_gonogo.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/jspsych_7_simple_reaction_time_task",
       "license": {
@@ -600,8 +578,7 @@
         "Study session"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_gonogo.png",
-        "alt": "Simple Reaction Time Task with Resume on Reload screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_gonogo.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/jspsych_simple_reaction_time_task_with_resume_on_reload",
       "license": {
@@ -626,8 +603,7 @@
         "OSWeb"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_osweb_lexical_decision.png",
-        "alt": "Lexical Decision screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_osweb_lexical_decision.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/44e1ea0b7487cbd5f278fb2f361f12ad",
       "license": {
@@ -651,8 +627,7 @@
         "jsPsych"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_lexicalDecision_word.png",
-        "alt": "Lexical Decision screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_lexicalDecision_word.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/lexical_decision",
       "license": {
@@ -699,8 +674,7 @@
         "p5.js"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/p5-js-screenshot5.gif",
-        "alt": "p5.js 2D Graphics Showcase screenshot"
+        "url": "https://www.jatos.org/img/example-studies/p5-js-screenshot5.gif"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/p5js-example",
       "license": {
@@ -724,8 +698,7 @@
         "interact.js"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_potatoCompass.png",
-        "alt": "Potato Compass screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_potatoCompass.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/potatoCompass",
       "license": {
@@ -750,8 +723,7 @@
         "Group Direct Messaging"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_prisonersDilemma.png",
-        "alt": "Prisoner's Dilemma screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_prisonersDilemma.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/prisoners_dilemma",
       "license": {
@@ -775,8 +747,7 @@
         "Prolific"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_consent_form.png",
-        "alt": "Prolific Example screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_consent_form.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/prolific",
       "license": {
@@ -800,8 +771,7 @@
         "Batch session"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_randomization_between_workers.png",
-        "alt": "Randomize (Multi-component) Tasks Between Workers screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_randomization_between_workers.png"
       },
       "authors": [
         {
@@ -830,8 +800,7 @@
         "Batch session"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_randomization_between_workers.png",
-        "alt": "Randomize Tasks Between Workers screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_randomization_between_workers.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/randomize_between_workers",
       "license": {
@@ -855,8 +824,7 @@
         "jsPsych"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_rdk.png",
-        "alt": "Random Dot Kinematogram screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_rdk.png"
       },
       "authors": [
         {
@@ -889,8 +857,7 @@
       ],
       "description": "Simple example of how to store results in CSV format.",
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_csv_example.png",
-        "alt": "Results in CSV screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_csv_example.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/csv_example",
       "license": {
@@ -916,8 +883,7 @@
         "OSWeb"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_osweb_reward_capture.png",
-        "alt": "Attentional Capture screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_osweb_reward_capture.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/ccbea0eb0e0a54f55badacac81073fa8",
       "license": {
@@ -963,8 +929,7 @@
         "Expfactory"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_selfRegulationSurvey.png",
-        "alt": "Survey (Self Regulation) screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_selfRegulationSurvey.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/self_regulation_survey",
       "license": {
@@ -989,8 +954,7 @@
         "Group Broadcast Message"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_snakeGame.png",
-        "alt": "Snake Game screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_snakeGame.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/snake_game",
       "license": {
@@ -1014,8 +978,7 @@
         "PsychoPy"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_stroop_psychopy.png",
-        "alt": "Stroop (PsychoPy) screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_stroop_psychopy.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/stroop_psychopy",
       "license": {
@@ -1042,8 +1005,7 @@
         "Batch session"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/ChatExample_4.png",
-        "alt": "Study, Group, and Batch Session screenshot"
+        "url": "https://www.jatos.org/img/example-studies/ChatExample_4.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/study_group_batch_session",
       "license": {
@@ -1067,8 +1029,7 @@
         "SurveyJS"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/survey-js-screenshot.png",
-        "alt": "Demographic and Survey Questions screenshot"
+        "url": "https://www.jatos.org/img/example-studies/survey-js-screenshot.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/survey-js",
       "license": {
@@ -1112,8 +1073,7 @@
       ],
       "description": "Shows how to embed a video with HTML 5 by using the browsers video player, YouTube, or the video.js JavaScript library.",
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_videoExample2.png",
-        "alt": "Video screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_videoExample2.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/video_example_study",
       "license": {
@@ -1139,8 +1099,7 @@
         "Result files"
       ],
       "screenshot": {
-        "url": "https://www.jatos.org/img/example-studies/Screenshot_video-recording.png",
-        "alt": "Video Recording screenshot"
+        "url": "https://www.jatos.org/img/example-studies/Screenshot_video-recording.png"
       },
       "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/video-recording",
       "license": {
