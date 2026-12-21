@@ -150,3 +150,42 @@ html[data-theme='dark'] .docusaurus-highlight-code-line {
   content:"\e072";
   color: #000000;
 }
+
+.dropdown:has(.dropdown__link--active) > .nav-community {
+  color: var(--ifm-color-primary);
+}
+
+.nav-support::before {
+  content: "♥";
+  color: #d64561;
+  margin-right: 0.4rem;
+}
+
+.nav-github svg {
+  width: 1.35rem;
+  height: 1.35rem;
+  vertical-align: middle;
+}
+
+.footer .footer__links {
+  margin-bottom: 0.5rem;
+}
+
+.footer__copyright a {
+  color: inherit;
+  text-decoration: underline;
+  white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+  .footer__links .footer__links {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    justify-content: center;
+    column-gap: 1.25rem;
+  }
+
+  .footer__link-separator {
+    display: none;
+  }
+}

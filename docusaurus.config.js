@@ -1,6 +1,9 @@
 // @ts-check
 // Note: type annotations allow type checking and IDEs autocompletion
 
+const {icon} = require('@fortawesome/fontawesome-svg-core');
+const {faGithub} = require('@fortawesome/free-brands-svg-icons/faGithub');
+
 const lightCodeTheme = require('prism-react-renderer').themes.github;
 const darkCodeTheme = require('prism-react-renderer').themes.dracula;
 
@@ -114,15 +117,29 @@ const config = {
             position: 'left'
           },
           {
-            type: 'doc',
-            docId: 'Overview/Contact-us',
+            label: 'Community',
             position: 'left',
-            label: 'Contact'
+            className: 'nav-community',
+            items: [
+              {label: 'Community forum', href: 'https://forum.cogsci.nl/categories/jatos'},
+              {label: 'Papers citing JATOS', to: '/Papers-Citing-JATOS', activeBaseRegex: '/Papers-Citing-JATOS([.]html)?/?$'},
+              {label: 'Report a bug', href: 'https://github.com/JATOS/JATOS/issues'},
+              {label: 'Contact us', to: '/Contact-us', activeBaseRegex: '/Contact-us([.]html)?/?$'},
+            ],
           },
           {
             to: '/Support-us',
             label: 'Support us',
-            position: 'right'
+            className: 'nav-support',
+            position: 'right',
+          },
+          {
+            href: 'https://github.com/JATOS/JATOS',
+            html: icon(faGithub).html.join(''),
+            'aria-label': 'JATOS on GitHub',
+            title: 'JATOS on GitHub',
+            className: 'nav-github',
+            position: 'right',
           },
           {
             type: 'docsVersionDropdown',
@@ -132,7 +149,13 @@ const config = {
       },
       footer: {
         style: 'dark',
-        copyright: `JATOS is free and <a href="https://github.com/JATOS/JATOS" class="footer__link-item">open source</a> and published under <a href="https://www.apache.org/licenses/LICENSE-2.0" class="footer__link-item">Apache License, version 2.0</a>`,
+        links: [
+          {label: 'GitHub', href: 'https://github.com/JATOS/JATOS'},
+          {label: 'Report a bug', href: 'https://github.com/JATOS/JATOS/issues'},
+          {label: 'Contact', to: '/Contact-us'},
+          {label: 'Support us', to: '/Support-us'},
+        ],
+        copyright: 'JATOS is free and open source under the <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache License 2.0</a>.',
       },
       prism: {
         theme: lightCodeTheme,
