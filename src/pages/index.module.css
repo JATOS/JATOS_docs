@@ -1,17 +1,102 @@
-/**
- * CSS files with the .module.css suffix will be treated as CSS modules
- * and scoped locally.
- */
-
-.heroBanner {
-  padding: 4rem 0;
-  text-align: center;
-  position: relative;
-  overflow: hidden;
+.home {
+  --ifm-link-color: #2469a5;
+  --ifm-color-primary: #2469a5;
 }
 
-@media screen and (max-width: 966px) {
-  .heroBanner {
-    padding: 2rem;
+:global([data-theme="dark"]) .home {
+  --ifm-link-color: #82c5ff;
+  --ifm-color-primary: #82c5ff;
+}
+
+.hero {
+  background: linear-gradient(115deg, var(--ifm-background-color, white), var(--ifm-color-primary-contrast-background));
+}
+
+.intro {
+  display: grid;
+  grid-template-columns: 4fr 5fr;
+  align-items: center;
+  gap: 5%;
+  padding-block: clamp(3rem, 6vw, 6rem);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  font-weight: 600;
+  color: var(--ifm-color-emphasis-800);
+  line-height: 1.3;
+  text-wrap: balance;
+}
+
+.brand img {
+  width: clamp(4rem, 6vw, 5.5rem);
+}
+
+.intro h1 {
+  font-size: clamp(2.6rem, 4.2vw, 4rem);
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+
+.intro h1 span {
+  color: var(--ifm-link-color);
+}
+
+.lead {
+  max-width: 29rem;
+  font-size: 1.15rem;
+  color: var(--ifm-color-emphasis-800);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-block: 1.6rem 1rem;
+}
+
+.actions a {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.download {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.95rem;
+}
+
+.download a {
+  font-weight: 600;
+}
+
+.download svg, .actions svg {
+  margin-inline: 0.2rem;
+}
+
+.preview {
+  display: block;
+  border-radius: 0.7rem;
+  overflow: hidden;
+  box-shadow: 0 1rem 2.8rem #12365a29, 0 0 0 1px #12365a18;
+  cursor: zoom-in;
+}
+
+.preview img {
+  display: block;
+  height: auto;
+  width: 100%;
+}
+
+@media (max-width: 996px) {
+  .intro {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    max-width: 43rem;
   }
 }

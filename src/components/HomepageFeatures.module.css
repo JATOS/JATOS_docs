@@ -1,11 +1,110 @@
-.features {
-  display: flex;
-  align-items: center;
-  padding: 2rem 0;
-  width: 100%;
+.section {
+  padding-block: clamp(2.5rem, 5vw, 4.5rem);
 }
 
-.featureSvg {
-  height: 200px;
-  width: 200px;
+.section h2 {
+  font-size: clamp(1.7rem, 3vw, 2.3rem);
+  letter-spacing: -0.03em;
+  margin-bottom: 2rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem 3rem;
+}
+
+.grid h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.55rem;
+}
+
+.grid svg {
+  margin-right: 0.35rem;
+}
+
+.grid p {
+  margin: 0;
+  color: var(--ifm-color-emphasis-800);
+}
+
+.catalog {
+  border-top: 1px solid var(--ifm-color-emphasis-200);
+}
+
+.catalog h2,
+.community h2 {
+  margin-bottom: 0.5rem;
+}
+
+.catalog .grid {
+  margin-block: 1.75rem;
+}
+
+.study img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: white;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.study:hover {
+  text-decoration: none;
+}
+
+.study:hover h3 {
+  text-decoration: underline;
+}
+
+.hosting {
+  background: var(--ifm-color-emphasis-100);
+}
+
+.hosting .grid > div {
+  display: flex;
+  flex-direction: column;
+  border-top: 3px solid #ffcc00;
+  padding-top: 1.25rem;
+}
+
+.hosting .grid p {
+  flex: 1;
+  margin-bottom: 0.75rem;
+}
+
+.hosting a {
+  font-weight: 600;
+}
+
+.credit {
+  font-size: 0.875rem;
+  margin: 2.5rem 0 0;
+}
+
+.community p {
+  max-width: 70ch;
+}
+
+.communityLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.75rem;
+  font-weight: 600;
+}
+
+@media (max-width: 996px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
 }

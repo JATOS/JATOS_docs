@@ -110,7 +110,7 @@ export default function StudyCatalog() {
   const localFeed = useBaseUrl('/study-catalog/studies.json');
   const feedUrl = siteConfig.customFields?.studyCatalogFeedUrl || localFeed;
   const {search} = useLocation();
-  const [query, setQuery] = useState('');
+  const [query, setQuery] = useState(() => new URLSearchParams(search).get('q') || '');
   const [badgeFilter, setBadgeFilter] = useState(
     () => new URLSearchParams(search).get('examples') === '1' ? 'example' : '',
   );
