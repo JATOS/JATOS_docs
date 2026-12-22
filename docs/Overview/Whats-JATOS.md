@@ -30,7 +30,7 @@ Please take a moment to complete our short, 3-minute **[survey](https://forms.gl
   * **Device Agnostic:** Code your studies to run on **mobile phones, tablets, desktops, and lab computers**—any device with a browser.
   * **Effortless Collaboration:** **Export and import** studies with ease, facilitating exchange with other researchers.
   * **Real-time Group Studies:** Conduct dynamic **group studies** where multiple participants can interact with each other in real time.
-  * **Participant recruitment:** Share study links through [Prolific](Use-Prolific.html) or [Sona Systems](End-page-after-your-study-finished.html#2-study-properties-end-redirect-url).
+  * **Participant recruitment:** Share study links through [Prolific](Use-Prolific.html) or [Sona Systems](Use-Sona-Systems.html).
   * **Participant Management:** Manage participants effectively, for example, to ensure each individual completes your study only **once**.
   * **Integrate with Your Tools:** Leverage the **JATOS API** to integrate JATOS with your existing research workflows and custom tools.
   * Ready to give it a spin? You can **try out JATOS** right now on *cortex*, our **[test server](JATOS-Tryout-Server.html)**.

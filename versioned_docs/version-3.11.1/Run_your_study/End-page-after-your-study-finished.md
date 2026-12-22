@@ -30,7 +30,7 @@ You might want to redirect participants to a different external page, such as a 
 
 You can pass arguments from the original study link URL to the redirect URL. Squared brackets in the `End Redirect URL` indicate that the string within these brackets is a parameter from the original study run link URL. JATOS will then replace the entire `[string]` with the value of that parameter.
 
-*Example with Sona Systems:*
+*Example with [Sona Systems](Use-Sona-Systems):*
 
   * If your study link is:
     ```
