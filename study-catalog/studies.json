@@ -332,7 +332,7 @@
     },
     {
       "id": "dot-density-metacognition",
-      "title": "Dot Densitity Metacognition",
+      "title": "Dot Density Metacognition",
       "distribution": {
         "type": "archive",
         "url": "https://github.com/JATOS/JATOS_examples/raw/main/examples/dot_density_metacognition.jzip"
