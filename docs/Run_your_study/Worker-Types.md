@@ -6,18 +6,18 @@ sidebar_position: 3
 
 ### Overview
 
-In JATOS, a **worker** (also known as a participant) is a person who runs a study, following Amazon MTurk's terminology. JATOS offers various worker types, each dictating how a participant can access and interact with a study. For instance, some worker types can run the same study multiple times, whereas others can do it only once.
+In JATOS, a **worker** (also known as a participant) is a person who runs a study. JATOS offers various worker types, each dictating how a participant can access and interact with a study. For instance, some worker types can run the same study multiple times, whereas others can do it only once.
 
 A **study link** is essentially the URL you provide to a worker. Each worker is associated with a specific study link, and their type naming align. For more information on study links, please also read [Run your study with study links](Run-your-Study-with-Study-Links.html).
 
-| | **Jatos Worker** | **Personal Single** | **Personal Multiple** | **General Single** | **General Multiple** | **MTurk (Sandbox)** |
-|---|---|---|---|---|---|---|
-| **Typical Use** | During study development | Small, targeted group, each receives a unique link | Small, targeted group (e.g., pilot workers, or those needing multiple attempts), each receives a unique link | Larger groups where links are shared (e.g., social media); single use per browser | Larger groups where links are shared (e.g., social media); multiple uses per browser | For Amazon MTurk |
-| **Repeat Same Study with Same Link** | (has no links) | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span>(keeps the same worker) | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span>(creates a new worker each time)| <span className="glyphicon glyphicon-ok-sign"></span> |
-| **Run Different Studies with Same Worker** | <span className="glyphicon glyphicon-ok-sign"></span> | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span> |
-| **Supports [Preview of Studies](Restricting-study-flow.html#allow-preview)** | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span> | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span> | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-remove-sign"></span> |
-| **Possible Bulk Creation** | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span> | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-remove-sign"></span> |
-| **Run Group Studies** | <span className="glyphicon glyphicon-ok-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span> |
+| | **Jatos Worker** | **Personal Single** | **Personal Multiple** | **General Single** | **General Multiple** |
+|---|---|---|---|---|---|
+| **Typical Use** | During study development | Small, targeted group, each receives a unique link | Small, targeted group (e.g., pilot workers, or those needing multiple attempts), each receives a unique link | Larger groups where links are shared (e.g., social media); single use per browser | Larger groups where links are shared (e.g., social media); multiple uses per browser |
+| **Repeat Same Study with Same Link** | (has no links) | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span>(keeps the same worker) | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span>(creates a new worker each time)|
+| **Run Different Studies with Same Worker** | <span className="glyphicon glyphicon-ok-sign"></span> | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-remove-sign"></span> |
+| **Supports [Preview of Studies](Restricting-study-flow.html#allow-preview)** | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span> | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span> | <span className="glyphicon glyphicon-remove-sign"></span> |
+| **Possible Bulk Creation** | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span> | <span className="glyphicon glyphicon-remove-sign"></span> | <span className="glyphicon glyphicon-remove-sign"></span> |
+| **Run Group Studies** | <span className="glyphicon glyphicon-ok-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span> | <span className="glyphicon glyphicon-ok-sign"></span> |
 
 -----
 
@@ -55,10 +55,6 @@ Keep in mind, however, that JATOS uses browser cookies to determine if the study
 
 A General Multiple study link is the least restrictive type and can be used **many times by different participants to run a study**. The key difference from a General Single link is that a General Multiple study link can be used repeatedly **even in the same browser**. Each time a General Multiple study link is used, a new General Multiple worker is created on-the-fly.
 
-### MTurk and MTurk Sandbox Workers
+### Legacy worker types
 
-MTurk and MTurk Sandbox workers access a JATOS study through a study link provided via Amazon's Mechanical Turk (MTurk).
-
-[Learn more about MTurk study links](Connect-to-Mechanical-Turk.html).
-
-**DATA PRIVACY NOTE:** If the same worker from MTurk participates in two of your studies, their two results will be linked to the same MTurk worker ID in JATOS. This means you could inadvertently gather data from different studies, potentially without the workers' explicit consent for such linking. For this reason, we recommend that you delete your data from JATOS as soon as you finish a study. This practice ensures that if the same MTurk worker takes part in a different study, they will receive a new MTurk worker ID, preventing automatic data linkage between different studies. See our [Data Privacy and Ethics](Data-Privacy-and-Ethics.html) page for more detailed information.
+Older studies and results may list **MTurk** or **MTurk Sandbox**. These types identified participants recruited through Amazon Mechanical Turk and test runs in its sandbox. See [Data Privacy and Ethics](Data-Privacy-and-Ethics.html) for how worker IDs can link results across studies.

@@ -4,6 +4,10 @@ slug: /Connect-to-Mechanical-Turk
 sidebar_position: 6
 ---
 
+:::warning[Archived instructions]
+Amazon [closed Mechanical Turk (MTurk)](https://docs.aws.amazon.com/mturk/) on September 30, 2026. These instructions are for historical reference only. For new studies, see [Use Prolific](./Use-Prolific.md).
+:::
+
 Use your JATOS study with Mturk is easy, although a fair amount of clicking is required.
 
 A good idea is always to try it yourself first in **MTurk Sandbox** before you let real workers do it.

@@ -21,8 +21,8 @@ Below are some key advantages and limitations of JATOS concerning data privacy. 
   * **Default Stored Data:** By default, JATOS stores the following information:
 
       * **Timestamps:** The server's time when the study and each of its components started and finished.
-      * **Worker Type:** The [worker type](Worker-Types.html) used (e.g., MTurk, General Single, Personal Multiple).
-      * **MTurk Specifics:** For MTurk workers, JATOS stores both the **confirmation code** and the **MTurk worker ID**. If an MTurk worker participates in multiple studies on the same JATOS instance, you could potentially associate data across those studies. MTurk workers may not be aware that you are the same researcher and can link data from different studies. To avoid this, consider exporting all study data and then deleting it from the JATOS database once your data collection is complete for a study. This ensures JATOS will treat a returning worker as new, assigning them a new worker ID.
+      * **Worker Type:** The [worker type](Worker-Types.html) used (e.g., General Single, Personal Multiple).
+      * **Legacy MTurk results:** Older results may contain an Amazon Mechanical Turk worker ID and a confirmation code. The same worker ID can link a participant’s results across studies. Consider this when sharing or combining datasets.
 
   * **Excluded Stored Data:** JATOS **does not** store information such as IP addresses or browser types (User-Agent or other HTTP header fields) by default.
 

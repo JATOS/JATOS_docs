@@ -13,7 +13,7 @@ const features = [
   },
   {
     icon: faLink, title: 'Recruit participants', to: '/Run-your-Study-with-Study-Links',
-    text: 'Share study links directly or recruit through platforms such as Prolific and MTurk.',
+    text: 'Share study links directly or recruit through Prolific or Sona Systems.',
   },
   {
     icon: faDatabase, title: 'Control your data', to: '/Manage-Results',

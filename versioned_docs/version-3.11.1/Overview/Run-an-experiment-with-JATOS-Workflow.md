@@ -37,7 +37,7 @@ For more important details, refer to [deploying your study to a server installat
 
 ## Step 3: Collect Data
 
-To gather data, you'll use [Study Links](Run-your-Study-with-Study-Links), which you can hand out to participants. JATOS supports various methods for this, allowing you to choose the appropriate [worker types](Worker-Types) for your needs. You have the option to use platforms like [MTurk](Connect-to-Mechanical-Turk) or [Prolific](Use-Prolific) for participant recruitment.
+To gather data, you'll use [Study Links](Run-your-Study-with-Study-Links), which you can hand out to participants. JATOS supports various methods for this, allowing you to choose the appropriate [worker types](Worker-Types) for your needs. You can also recruit participants through [Prolific](Use-Prolific) or [Sona Systems](End-page-after-your-study-finished#2-study-properties-end-redirect-url).
 
 -----
 

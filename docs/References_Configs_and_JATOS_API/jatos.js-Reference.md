@@ -125,7 +125,7 @@ Current version of the ***jatos.js*** library
 
 ### `jatos.urlQueryParameters`
 
-Original query string parameters of the URL that starts the study. It is provided as a JavaScript object; the value is `{}` if no query string parameters are present. This might be useful to pass on information from outside of JATOS into a study run, e.g., if you want to pass on information like gender and age. However, if you know the information beforehand, it's easier to put them in the study/component input (in the study/component properties). Another example is MTurk, which passes on its worker's ID via a URL query parameter.
+Original query string parameters of the URL that starts the study. It is provided as a JavaScript object; the value is `{}` if no query string parameters are present. This might be useful to pass on information from outside of JATOS into a study run, e.g., if you want to pass on information like gender and age. However, if you know the information beforehand, it's easier to put them in the study/component input (in the study/component properties).
 
 **Examples**
 
@@ -143,7 +143,7 @@ Original query string parameters of the URL that starts the study. It is provide
 
     Then those parameter will be accessible during the study run as `jatos.urlQueryParameters.a` and `jatos.urlQueryParameters.foo`.
 
-2.  MTurk uses for its worker ID the URL query parameter 'workerId' and this is accessible via `jatos.urlQueryParameters.workerId`.
+2.  If your [Prolific](Use-Prolific.html) study link includes `PROLIFIC_PID`, read the participant ID with `jatos.urlQueryParameters.PROLIFIC_PID`.
 
 -----
 
@@ -974,7 +974,7 @@ As of version 3.9.7, this function has been renamed to `jatos.endStudyWithoutRed
 
 ### `jatos.endStudyWithoutRedirect`
 
-Ends the study and afterwards, the study is not redirected to the JATOS' end page. If the study was run by an MTurk worker, the confirmation code will be in the response. It offers callbacks, either as parameters or via a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise), to signal success or failure in the ending.
+Ends the study and afterwards, the study is not redirected to the JATOS' end page. For legacy MTurk runs, the response includes the confirmation code. It offers callbacks, either as parameters or via a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise), to signal success or failure in the ending.
 
 * `@param {boolean} [successful]` - `true` if the study should finish successfully; `false` otherwise.
 * `@param {string} [message]` - Message that will be stored together with the study results and is accessible via JATOS' GUI result pages. The message can be a maximum of 255 characters long.
@@ -1002,7 +1002,7 @@ Ends the study and afterwards, the study is not redirected to the JATOS' end pag
     jatos.endStudyWithoutRedirect(false, "some error description");
     ```
 
-4.  End study and show the confirmation code to the MTurk worker.
+4.  Legacy MTurk example: End the study and display the confirmation code.
 
     ```javascript
     jatos.endStudyWithoutRedirect().then((confirmationCode) => {

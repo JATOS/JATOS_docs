@@ -14,11 +14,11 @@ If you include a file named `endPage.html` in your study assets folder alongside
 
 **Hint 1:** Be aware that within `endPage.html`, you **cannot** load or use any other files from the study assets folder. Due to security reasons, once the study is finished, JATOS prevents access to other files from this folder, as well as from any of the JATOS sessions (study, batch, and group). However, this does not prevent you from loading images or libraries (or any other resources) directly from the internet.
 
-**Hint 2:** If you run the study with an **MTurk Worker**, you will likely want to display the confirmation code to your worker. This code is passed to `endPage.html` in a cookie with the name `JATOS_CONFIRMATION_CODE`.
+**Hint 2:** If you run your study using the **JATOS GUI (Run button)**, it will not display `_endPage.html_` but will instead redirect you back to JATOS' GUI.
 
-**Hint 3:** If you run your study using the **JATOS GUI (Run button)**, it will not display `endPage.html` but will instead redirect you back to JATOS' GUI.
+**Hint 2:** If you run your study using the **JATOS GUI (Run button)**, it will not display `endPage.html` but will instead redirect you back to JATOS' GUI.
 
-**Hint 4:** The **End redirect URL** defined in the study properties has higher priority then `endPage.html` and will be used if both are set.
+**Hint 3:** The **End redirect URL** defined in the study properties has higher priority then `endPage.html` and will be used if both are set.
 
 -----
 
@@ -28,11 +28,9 @@ You might want to redirect participants to a different external page, such as a 
 
 ![screenshot](/img/v39x/end-redirect-url.png)
 
-**Hint:** If you run the study with an **MTurk Worker**, you will likely want to display the confirmation code to your worker. This code is passed as a URL query parameter named `confirmationCode`.
-
 You can pass arguments from the original study link URL to the redirect URL. Squared brackets in the `End Redirect URL` indicate that the string within these brackets is a parameter from the original study run link URL. JATOS will then replace the entire `[string]` with the value of that parameter.
 
-*Example:*
+*Example with Sona Systems:*
 
   * If your study link is:
     ```

@@ -36,13 +36,9 @@ In longitudinal studies, you aim to collect data from the same participant multi
 
 If your sample size is relatively small and logistically feasible, you could send individualized [Personal Multiple study links](Run-your-Study-with-Study-Links.html) to each participant. When a participant runs a study using such a link, JATOS assigns them a unique ID. You can access this worker ID in your JavaScript via [`jatos.workerId`](jatos.js-Reference.html#jatosworkerid) from the _jatos.js_ library.
 
-### Using MTurk
-
-If you are recruiting participants through MTurk, it's straightforward: You can access the MTurk worker ID in your JavaScript through `jatos.urlQueryParameters.workerId`. Alternatively, you can also use JATOS' [`jatos.workerId`](jatos.js-Reference.html#jatosworkerid).
-
 ### Using Prolific
 
-If you are using Prolific for recruitment, the process is slightly more involved. To access the worker ID, you first need to configure Prolific to include it in their query parameters. In Prolific, go to Study Settings and enable the option to include special query parameters in the URL.
+To access the worker ID, you first need to configure Prolific to include it in their query parameters. In Prolific, go to Study Settings and enable the option to include special query parameters in the URL.
 
 If you select these options in Prolific, you'll be able to collect the Prolific ID from your JavaScript using `jatos.urlQueryParameters`. For example:
 

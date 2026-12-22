@@ -73,12 +73,6 @@ As with Personal links, you can toggle between two link types
     
 Use the <FAIcon icon="fa-regular fa-clipboard" /> button to copy the link to the clipboard, or the <span class="glyphicon glyphicon-qrcode"></span> button to get the QR code.
 
-### MTurk Type Links
-
-![Study Links page screenshot](/img/v39x/study_links_6.png)
-
-Information on how to connect to MTurk and add study links is described on its own page: [Connect to Mechanical Turk](Connect-to-Mechanical-Turk.html).
-
 -----
 
 ## Study Entry Page
