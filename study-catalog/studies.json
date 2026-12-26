@@ -101,6 +101,42 @@
       "minJatosVersion": "3.5.1"
     },
     {
+      "id": "bart",
+      "title": "Balloon Analogue Risk Task (BART)",
+      "description": "Pump a balloon to earn virtual points or bank them before it bursts. Includes practice, configurable burst range and rewards, decision times and adjusted pump counts.",
+      "authors": [
+        {
+          "name": "JATOS team"
+        }
+      ],
+      "badges": [
+        "example"
+      ],
+      "tags": [
+        "jsPsych 8",
+        "Decision making",
+        "Risk taking"
+      ],
+      "studyVersion": "0.1",
+      "testedWithJatosVersions": [
+        "3.11.3",
+        "4.0.0"
+      ],
+      "distribution": {
+        "type": "archive",
+        "url": "https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/bart/BART.jzip"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_example_studies/tree/v0.1/bart",
+      "screenshot": {
+        "url": "https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/bart/screenshot.png"
+      },
+      "publicationUrl": "https://pubmed.ncbi.nlm.nih.gov/12075692/",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    },
+    {
       "id": "batch-chat",
       "title": "Batch Chat",
       "distribution": {
@@ -264,17 +300,18 @@
       "id": "consent-form",
       "title": "Simple Consent Form",
       "distribution": {
-        "type": "archive",
-        "url": "https://github.com/JATOS/JATOS_examples/raw/main/examples/consent_form.jzip"
+        "type": "git",
+        "url": "https://github.com/JATOS/study-consent-form.git",
+        "ref": "v1.0.0"
       },
       "badges": [
         "example"
       ],
-      "description": "Simple example of a consent form with text and buttons ‘I agree’ and ‘Cancel’.",
+      "description": "Simple example of a consent form with text and buttons ‘I agree’ and ‘I disagree’.",
       "screenshot": {
         "url": "https://www.jatos.org/img/example-studies/Screenshot_consent_form.png"
       },
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/consent_form",
+      "sourceUrl": "https://github.com/JATOS/study-consent-form",
       "license": {
         "name": "Apache 2.0",
         "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
@@ -331,6 +368,42 @@
       "minJatosVersion": "3.5.1"
     },
     {
+      "id": "digit-span",
+      "title": "Digit Span",
+      "description": "Recall visually presented digits in forward and backward order. Includes practice with feedback, configurable list lengths and pacing, and an editable lab.js Builder project.",
+      "authors": [
+        {
+          "name": "JATOS team"
+        }
+      ],
+      "badges": [
+        "example"
+      ],
+      "tags": [
+        "lab.js",
+        "Working memory",
+        "Cognitive psychology"
+      ],
+      "studyVersion": "0.1",
+      "testedWithJatosVersions": [
+        "3.11.3",
+        "4.0.0"
+      ],
+      "distribution": {
+        "type": "archive",
+        "url": "https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/digit-span/Digit-Span.jzip"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_example_studies/tree/v0.1/digit-span",
+      "screenshot": {
+        "url": "https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/digit-span/screenshot.png"
+      },
+      "publicationUrl": "https://doi.org/10.1093/mind/os-12.45.75",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    },
+    {
       "id": "dot-density-metacognition",
       "title": "Dot Density Metacognition",
       "distribution": {
@@ -373,6 +446,79 @@
       },
       "minJatosVersion": "3.5.1",
       "tags": []
+    },
+    {
+      "id": "flanker",
+      "title": "Eriksen Flanker Task",
+      "description": "Respond to the middle arrow while ignoring the surrounding arrows. Includes practice feedback, balanced congruent and incongruent trials, editable key and timing settings, and a lab.js Builder project.",
+      "authors": [
+        {
+          "name": "JATOS team"
+        }
+      ],
+      "badges": [
+        "example"
+      ],
+      "tags": [
+        "lab.js",
+        "Attention",
+        "Cognitive psychology",
+        "Executive function"
+      ],
+      "studyVersion": "0.1",
+      "testedWithJatosVersions": [
+        "3.11.3",
+        "4.0.0"
+      ],
+      "distribution": {
+        "type": "archive",
+        "url": "https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/flanker/Flanker.jzip"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_example_studies/tree/v0.1/flanker",
+      "screenshot": {
+        "url": "https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/flanker/screenshot.png"
+      },
+      "publicationUrl": "https://doi.org/10.3758/BF03203267",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    },
+    {
+      "id": "go-no-go",
+      "title": "Go/No-Go Task",
+      "description": "Press Space for X and withhold for O. This fixed-pace keyboard task includes practice feedback, configurable letters and timing, and separate scores for misses and false alarms.",
+      "authors": [
+        {
+          "name": "JATOS team"
+        }
+      ],
+      "badges": [
+        "example"
+      ],
+      "tags": [
+        "jsPsych 8",
+        "Response inhibition",
+        "Cognitive psychology",
+        "Executive function"
+      ],
+      "studyVersion": "0.1",
+      "testedWithJatosVersions": [
+        "3.11.3",
+        "4.0.0"
+      ],
+      "distribution": {
+        "type": "archive",
+        "url": "https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/go-no-go/Go-No-Go.jzip"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_example_studies/tree/v0.1/go-no-go",
+      "screenshot": {
+        "url": "https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/go-no-go/screenshot.png"
+      },
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
     },
     {
       "id": "group-and-batch-test",
@@ -429,14 +575,14 @@
       "id": "hello-world",
       "title": "Hello World",
       "distribution": {
-        "type": "archive",
-        "url": "https://github.com/JATOS/JATOS_examples/raw/main/examples/hello_world.jzip"
+        "type": "git",
+        "url": "https://github.com/JATOS/study-hello-world.git"
       },
       "badges": [
         "example"
       ],
       "description": "Everything starts with a Hello World!",
-      "sourceUrl": "https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/hello_world",
+      "sourceUrl": "https://github.com/JATOS/study-hello-world",
       "license": {
         "name": "Apache 2.0",
         "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
@@ -635,6 +781,43 @@
         "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
       },
       "minJatosVersion": "3.5.1"
+    },
+    {
+      "id": "n-back",
+      "title": "N-Back Task",
+      "description": "Compare each letter with the one N positions earlier. This keyboard task includes a 2-back demo, practice feedback, unscored warm-up letters and configurable memory load, match frequency and timing.",
+      "authors": [
+        {
+          "name": "JATOS team"
+        }
+      ],
+      "badges": [
+        "example"
+      ],
+      "tags": [
+        "jsPsych 8",
+        "Working memory",
+        "Cognitive psychology",
+        "Executive function"
+      ],
+      "studyVersion": "0.1",
+      "testedWithJatosVersions": [
+        "3.11.3",
+        "4.0.0"
+      ],
+      "distribution": {
+        "type": "archive",
+        "url": "https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/n-back/N-Back.jzip"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_example_studies/tree/v0.1/n-back",
+      "screenshot": {
+        "url": "https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/n-back/screenshot.png"
+      },
+      "publicationUrl": "https://doi.org/10.1037/h0043688",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
     },
     {
       "id": "ouvrai-vr-demo",
@@ -915,6 +1098,42 @@
       "minJatosVersion": "3.5.1"
     },
     {
+      "id": "self-paced-reading",
+      "title": "Self-Paced Reading",
+      "description": "Read one word at a time and answer a comprehension question after each sentence. Includes practice feedback, editable sentences and word-level reading times.",
+      "authors": [
+        {
+          "name": "JATOS team"
+        }
+      ],
+      "badges": [
+        "example"
+      ],
+      "tags": [
+        "jsPsych 8",
+        "Reading",
+        "Psycholinguistics"
+      ],
+      "studyVersion": "0.1",
+      "testedWithJatosVersions": [
+        "3.11.3",
+        "4.0.0"
+      ],
+      "distribution": {
+        "type": "archive",
+        "url": "https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/self-paced-reading/Self-Paced-Reading.jzip"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_example_studies/tree/v0.1/self-paced-reading",
+      "screenshot": {
+        "url": "https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/self-paced-reading/screenshot.png"
+      },
+      "publicationUrl": "https://pubmed.ncbi.nlm.nih.gov/6213735/",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    },
+    {
       "id": "self-regulation-survey",
       "title": "Survey (Self Regulation)",
       "distribution": {
@@ -986,6 +1205,43 @@
         "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
       },
       "minJatosVersion": "3.5.1"
+    },
+    {
+      "id": "stroop",
+      "title": "Stroop Task",
+      "description": "Identify the ink color while ignoring the word. This keyboard task includes practice feedback, congruent and incongruent color words, neutral strings, and configurable demo and research profiles.",
+      "authors": [
+        {
+          "name": "JATOS team"
+        }
+      ],
+      "badges": [
+        "example"
+      ],
+      "tags": [
+        "jsPsych 8",
+        "Attention",
+        "Cognitive psychology",
+        "Executive function"
+      ],
+      "studyVersion": "0.1",
+      "testedWithJatosVersions": [
+        "3.11.3",
+        "4.0.0"
+      ],
+      "distribution": {
+        "type": "archive",
+        "url": "https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/stroop/Stroop.jzip"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_example_studies/tree/v0.1/stroop",
+      "screenshot": {
+        "url": "https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/stroop/screenshot.png"
+      },
+      "publicationUrl": "https://doi.org/10.1037/h0054651",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
     },
     {
       "id": "study-group-and-batch-session",
@@ -1107,6 +1363,43 @@
         "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
       },
       "minJatosVersion": "3.5.1"
+    },
+    {
+      "id": "visual-search",
+      "title": "Visual Search",
+      "description": "Find a red circle among blue circles or a mix of blue circles and red squares. Compare feature and conjunction search at three set sizes. Includes practice feedback and an editable OpenSesame project.",
+      "authors": [
+        {
+          "name": "JATOS team"
+        }
+      ],
+      "badges": [
+        "example"
+      ],
+      "tags": [
+        "OpenSesame",
+        "OSWeb",
+        "Attention",
+        "Cognitive psychology"
+      ],
+      "studyVersion": "0.1",
+      "testedWithJatosVersions": [
+        "3.11.3",
+        "4.0.0"
+      ],
+      "distribution": {
+        "type": "archive",
+        "url": "https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/visual-search/Visual-Search.jzip"
+      },
+      "sourceUrl": "https://github.com/JATOS/JATOS_example_studies/tree/v0.1/visual-search",
+      "screenshot": {
+        "url": "https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/visual-search/screenshot.png"
+      },
+      "publicationUrl": "https://doi.org/10.1016/0010-0285(80)90005-5",
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
     }
   ]
 }
