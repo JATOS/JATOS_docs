@@ -8,15 +8,39 @@ import styles from './Study-Catalog.module.css';
 const BATCH_SIZE = 12;
 const DESCRIPTION_LIMIT = 140;
 const PALETTES = [
-  ['#24306e', '#e16c50', '#f7be63'],
-  ['#165750', '#56b5aa', '#f0d477'],
-  ['#672950', '#df6483', '#f4a478'],
-  ['#2b477a', '#728be8', '#9ed3f0'],
-  ['#583761', '#aa72c7', '#e7a5bd'],
-  ['#264d39', '#78a956', '#ead38b'],
-  ['#6b3926', '#d07138', '#ecc16b'],
-  ['#234f65', '#50aebd', '#a8d7a2'],
+  ['#20143c', '#9d77ff', '#fc9bc5'],
+  ['#06392c', '#8ee565', '#f7e467'],
+  ['#732d13', '#ff9155', '#ffe1a0'],
+  ['#132b56', '#55c9ff', '#d2f3ff'],
+  ['#f5d8e6', '#ac245d', '#43213b'],
+  ['#ffe9a8', '#db5624', '#163d37'],
+  ['#c5eff0', '#007781', '#20385c'],
+  ['#dbe1fa', '#4b4aa2', '#e6604e'],
 ];
+const TILE_SHAPES = [
+  null, styles.block, styles.disc, styles.triangle, styles.arc,
+];
+
+function thumbnailPattern(id) {
+  // Seed the pattern with the catalog ID so edits to the title keep the same image.
+  let seed = 2166136261;
+  for (const character of id) {
+    seed = Math.imul(seed ^ character.codePointAt(0), 16777619);
+  }
+  function next() {
+    seed ^= seed << 13;
+    seed ^= seed >>> 17;
+    seed ^= seed << 5;
+    return seed >>> 0;
+  }
+  const palette = PALETTES[next() % PALETTES.length];
+  const tiles = Array.from({length: 24}, () => ({
+    shape: TILE_SHAPES[next() % TILE_SHAPES.length],
+    color: palette[1 + (next() % 2)],
+    rotation: (next() % 4) * 90,
+  }));
+  return {background: palette[0], tiles};
+}
 
 function StudyDescription({study}) {
   const [expanded, setExpanded] = useState(false);
@@ -56,18 +80,20 @@ function StudyThumbnail({study}) {
 
   const words = study.title.match(/[\p{L}\p{N}]+/gu) ?? [];
   const initials = words.slice(0, 3).map(word => Array.from(word)[0]).join('').toUpperCase();
-  const hash = Array.from(study.title).reduce(
-    (value, character) => Math.imul(value ^ character.codePointAt(0), 16777619) >>> 0,
-    2166136261,
-  );
-  const [base, accent, highlight] = PALETTES[(hash >>> 20) % PALETTES.length];
-  const pattern = [styles.arcs, styles.stripes, styles.tiles][(hash >>> 8) % 3];
+  const {background, tiles} = thumbnailPattern(study.id);
 
   return (
-    <div className={`${styles.thumbnail} ${styles.placeholder} ${pattern}`}
-      style={{'--tile-base': base, '--tile-accent': accent, '--tile-highlight': highlight}}
-      aria-hidden="true">
-      <span>{initials || '◇'}</span>
+    <div className={`${styles.thumbnail} ${styles.placeholder}`}
+      style={{backgroundColor: background}} aria-hidden="true">
+      <div className={styles.mosaic}>
+        {tiles.map(({shape, color, rotation}, position) => (
+          <div key={position} className={styles.tile}>
+            {shape && <div className={shape}
+              style={{backgroundColor: color, transform: `rotate(${rotation}deg)`}} />}
+          </div>
+        ))}
+      </div>
+      <span className={styles.monogram}>{initials || '◇'}</span>
     </div>
   );
 }

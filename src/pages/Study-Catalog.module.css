@@ -34,38 +34,55 @@
 }
 
 .placeholder {
+  position: relative;
   display: grid;
   place-items: center;
-  background-color: var(--tile-base);
+  overflow: hidden;
+}
+
+.mosaic {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+}
+
+.tile {
+  display: grid;
+  place-items: center;
+}
+
+.tile > div {
+  width: 76%;
+  aspect-ratio: 1;
+}
+
+.disc {
+  border-radius: 50%;
+}
+
+.block {
+  border-radius: 0.12em;
+}
+
+.triangle {
+  clip-path: polygon(0 0, 100% 0, 0 100%);
+}
+
+.arc {
+  border-radius: 100% 0 0;
+}
+
+.monogram {
+  position: relative;
+  padding: 0.18em 0.5em;
+  border-radius: 0.25em;
+  background: #171921;
   color: #fff;
   font-size: 2rem;
   font-weight: 700;
-  letter-spacing: 0.12em;
-}
-
-.placeholder span {
-  padding: 0.25em 0.5em;
-  border-radius: 0.35em;
-  background-color: var(--tile-base);
-}
-
-.arcs {
-  background-image: repeating-radial-gradient(circle at 85% 130%,
-    var(--tile-highlight) 0 0.5rem, var(--tile-accent) 0.5rem 1.65rem,
-    var(--tile-base) 1.65rem 2.8rem);
-}
-
-.stripes {
-  background-image: repeating-linear-gradient(130deg,
-    var(--tile-base) 0 1.6rem, var(--tile-accent) 1.6rem 2.55rem,
-    var(--tile-highlight) 2.55rem 2.8rem);
-}
-
-.tiles {
-  background-image: conic-gradient(from 45deg,
-    var(--tile-accent) 25%, var(--tile-base) 0 50%,
-    var(--tile-highlight) 0 75%, var(--tile-base) 0);
-  background-size: 3.25rem 3.25rem;
+  letter-spacing: 0.1em;
 }
 
 .description {
